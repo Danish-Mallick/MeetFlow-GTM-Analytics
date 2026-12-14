@@ -4,6 +4,8 @@
 
 A customer can reserve a venue in May and hold the event in October. May tells us when the customer used the platform. October tells us when the venue needs capacity. The contract start date tells us how quickly the customer started using the service.
 
+[![The monthly event rate peaks in autumn in both 2024 and 2025. The 2026 series runs through June. Open the timing slides.](../presentation/slides/slide-09.jpg)](../presentation/README.md#event-timing-and-renewal)
+
 ## Why show events per 100 active customers?
 
 Consider January and August 2025. The event count rose from 26 to 37. The active customer base grew from about 67 to 116. Each customer was actually holding fewer events on average in August.

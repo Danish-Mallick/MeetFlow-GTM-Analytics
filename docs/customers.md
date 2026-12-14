@@ -4,6 +4,8 @@
 
 A large contract matters only if the team has a realistic chance of winning it. I compared the likelihood of winning, annual subscription value, first-year bookings, renewal and the number of potential customers left.
 
+[![Large finance firms had a 56.5% win rate and an average annual contract of about €66,000. Open the customer slides.](../presentation/slides/slide-06.jpg)](../presentation/README.md#which-companies-to-approach)
+
 ## Start with finance companies employing 1,000–4,999 people
 
 Of 144 leads in this group, 23 opportunities had reached a decision. MeetFlow won 13. That gives **56.5% of decided deals** and **9.0% of leads**. The first figure helps Sales evaluate an opportunity. The second helps Marketing estimate the work needed to find one customer. These are all-history results through June 2026.

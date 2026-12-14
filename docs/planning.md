@@ -4,6 +4,8 @@
 
 The aim is to win customers who will use the platform and renew. Subscription value gives us a common measure for the acquisition decision. Later, the team can check whether those customers booked events and stayed.
 
+[![How the proposed €1.5 million budget compares with spending in 2025. Open the budget slides.](../presentation/slides/slide-12.jpg)](../presentation/README.md#budget-and-forecast)
+
 ## Proposed allocation
 
 The following amounts are spending limits. They reflect a commercial decision about which channels to expand, protect or test. The model estimates what each choice might produce.

@@ -4,6 +4,8 @@
 
 A lead is a recorded contact with a potential buyer. A customer is a company that signed a subscription. The sales funnel follows the steps between the two.
 
+[![The sales funnel from 5,934 leads to 203 customers. Open the acquisition slides.](../presentation/slides/slide-04.jpg)](../presentation/README.md#how-leads-become-customers)
+
 ## Where the funnel narrows
 
 This first view includes every unique lead from January 2024 through June 2026. A lead appears once in each stage it reached.

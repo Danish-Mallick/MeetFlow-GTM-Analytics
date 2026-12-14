@@ -10,6 +10,8 @@
 4. In the budget section, compare the proposed plan with the 2025 spending shares. Then choose each option capped at 18 referral wins. Notice how the customer counts converge.
 5. For exact figures, open the [CSV tables](../results/). If a spreadsheet puts a whole row in one cell, import it as UTF-8 with a comma separator and a period for decimals. The six [source files](../data/) use tabs.
 
+[![The original dashboard shows 2025 lead conversion and costs alongside customer activation and renewal. Open the performance slides.](../presentation/slides/slide-15.jpg)](../presentation/README.md#tracking-performance)
+
 ## Rebuild the database
 
 Use [Node.js](https://nodejs.org/) 24. This project uses its built-in SQLite engine. Open a terminal in the folder containing `run.mjs`. On Windows, right-click the extracted folder and choose **Open in Terminal** if available.

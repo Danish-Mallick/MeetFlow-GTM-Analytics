@@ -36,6 +36,8 @@ The code solves this by counting contracts in `pipeline`, summarising booking hi
 
 ## Decisions made during cleaning
 
+[![The four checks cover leads, contract values, booking records and missing data. Open the detailed checks in the appendix.](../presentation/slides/slide-03.jpg)](../presentation/README.md#appendix)
+
 The original values stay in the source tables. Derived columns sit beside them so a reviewer can check every rule. The issue counts below can overlap.
 
 | Finding | What the analysis does | Why it matters |
