@@ -1,0 +1,766 @@
+opp_id	lead_id	account_id	opp_created_date	close_date	stage	product	acv_eur	lost_reason
+O50000	L100001		2024-01-29	2024-02-24	Closed Lost	Venue Sourcing	3950	Price / budget
+O50001	L100004		2024-01-18	2024-03-13	Closed Lost	Venue Sourcing + Hotel Group Booking	26690	Missing feature
+O50002	L100009	A20002	2024-01-25	2024-05-16	Closed Won	Venue Sourcing + Hotel Group Booking	58680	
+O50003	L100028	A20003	2024-01-23	2024-03-31	Closed Won	Venue Sourcing	0	
+O50004	L100030	A20004	2024-01-30	2024-03-30	Closed Won	Venue Sourcing + Hotel Group Booking	16240	
+O50005	L100054	A20005	2024-01-31	2024-05-05	Closed Won	Venue Sourcing + Hotel Group Booking	97760	
+O50006	L100057		2024-01-26	2024-04-07	Closed Lost	Venue Sourcing	12230	No decision
+O50007	L100058	A20007	2024-02-10	2024-05-13	Closed Won	Full Event Management Suite	98250	
+O50008	L100066	A20008	2024-01-22	2024-03-08	Closed Won	Venue Sourcing	9140	
+O50009	L100068		2024-02-10	2024-03-09	Closed Lost	Full Event Management Suite	18670	Chose competitor
+O50010	L100071	A20010	2024-01-28	2024-06-01	Closed Won	Venue Sourcing + Hotel Group Booking	69420	
+O50011	L100080		2024-02-07	2024-04-26	Closed Lost	Venue Sourcing	55130	Procurement / compliance
+O50012	L100081		2024-01-31	2024-04-29	Closed Lost	Full Event Management Suite	45690	Missing feature
+O50013	L100088		2024-01-23	2024-02-18	Closed Lost	Venue Sourcing + Hotel Group Booking	3450	Price / budget
+O50014	L100092	A20014	2024-02-17	2024-07-24	Closed Won	Venue Sourcing + Hotel Group Booking	101880	
+O50015	L100098	A20015	2024-02-15	2024-05-18	Closed Won	Venue Sourcing + Hotel Group Booking	19060	
+O50016	L100103		2024-02-03	2024-05-10	Closed Lost	Venue Sourcing	37900	Chose competitor
+O50017	L100106		2024-02-19	2024-04-26	Closed Lost	Venue Sourcing + Hotel Group Booking	25010	No decision
+O50018	L100122		2024-02-19	2024-04-19	Closed Lost	Full Event Management Suite	31980	No decision
+O50019	L100128		2024-01-30	2024-02-13	Closed Lost	Venue Sourcing + Hotel Group Booking	4870	No decision
+O50020	L100131		2024-02-08	2024-03-15	Closed Lost	Venue Sourcing	5050	Chose competitor
+O50021	L100144		2024-01-31	2024-04-22	Closed Lost	Venue Sourcing + Hotel Group Booking	17840	Price / budget
+O50022	L100154		2024-02-24	2024-03-21	Closed Lost	Venue Sourcing	3610	Price / budget
+O50023	L100163	A20023	2024-02-22	2024-05-01	Closed Won	Venue Sourcing	12160	
+O50024	L100174		2024-02-29	2024-04-01	Closed Lost	Venue Sourcing	18980	Chose competitor
+O50025	L100178	A20025	2024-02-14	2024-04-19	Closed Won	Venue Sourcing + Hotel Group Booking	107620	
+O50026	L100186		2024-02-21	2024-03-22	Closed Lost	Full Event Management Suite	36520	Missing feature
+O50027	L100188	A20027	2024-02-18	2024-04-01	Closed Won	Venue Sourcing	4610	
+O50028	L100189		2024-02-18	2024-05-04	Closed Lost	Venue Sourcing + Hotel Group Booking	15620	Price / budget
+O50029	L100195		2024-02-17	2024-05-21	Closed Lost	Full Event Management Suite	22090	Missing feature
+O50030	L100201	A20030	2024-02-17	2024-05-28	Closed Won	Venue Sourcing + Hotel Group Booking	42970	
+O50031	L100202	A20031	2024-02-25	2024-03-25	Closed Won	Venue Sourcing + Hotel Group Booking	4920	
+O50032	L100208	A20032	2024-02-19	2024-03-24	Closed Won	Venue Sourcing + Hotel Group Booking	3420	
+O50033	L100213		2024-02-10	2024-05-31	Closed Lost	Venue Sourcing + Hotel Group Booking	80890	Procurement / compliance
+O50034	L100222		2024-02-28	2024-05-11	Closed Lost	Full Event Management Suite	225650	Missing feature
+O50035	L100227		2024-03-06	2024-04-14	Closed Lost	Venue Sourcing + Hotel Group Booking	6990	Chose competitor
+O50036	L100231		2024-02-26	2024-05-07	Closed Lost	Full Event Management Suite	87260	Chose competitor
+O50037	L100234		2024-03-11	2024-06-01	Closed Lost	Full Event Management Suite	141500	No decision
+O50038	L100240		2024-02-29	2024-05-24	Closed Lost	Venue Sourcing + Hotel Group Booking	77860	Chose competitor
+O50039	L100254		2024-03-11	2024-08-22	Closed Lost	Full Event Management Suite	121620	Procurement / compliance
+O50040	L100255		2024-02-23	2024-09-16	Closed Lost	Venue Sourcing + Hotel Group Booking	81720	Price / budget
+O50041	L100257		2024-02-24	2024-04-19	Closed Lost	Venue Sourcing	44340	Missing feature
+O50042	L100261		2024-03-04	2024-06-17	Closed Lost	Full Event Management Suite	88600	Chose competitor
+O50043	L100262		2024-02-19	2024-03-11	Closed Lost	Venue Sourcing	3480	No decision
+O50044	L100275		2024-03-13	2024-04-13	Closed Lost	Venue Sourcing	4010	No decision
+O50045	L100291	A20045	2024-03-09	2024-05-20	Closed Won	Venue Sourcing + Hotel Group Booking	53930	
+O50046	L100304		2024-03-07	2024-03-31	Closed Lost	Venue Sourcing + Hotel Group Booking	6860	Timing / event cancelled
+O50047	L100305	A20047	2024-03-06	2024-04-14	Closed Won	Venue Sourcing + Hotel Group Booking	5410	
+O50048	L100310	A20048	2024-03-17	2024-05-27	Closed Won	Venue Sourcing + Hotel Group Booking	52110	
+O50049	L100331		2024-03-18	2024-04-02	Closed Lost	Venue Sourcing + Hotel Group Booking	8080	Timing / event cancelled
+O50050	L100337		2024-03-17	2024-07-02	Closed Lost	Venue Sourcing + Hotel Group Booking	38650	Procurement / compliance
+O50051	L100346		2024-03-26	2024-04-21	Closed Lost	Venue Sourcing + Hotel Group Booking	5590	Chose competitor
+O50052	L100349		2024-03-23	2024-06-30	Closed Lost	Venue Sourcing + Hotel Group Booking	94820	Missing feature
+O50053	L100356		2024-03-05	2024-06-08	Closed Lost	Venue Sourcing	35820	Procurement / compliance
+O50054	L100368		2024-03-26	2024-04-28	Closed Lost	Venue Sourcing	5540	Chose competitor
+O50055	L100377		2024-03-10	2024-04-24	Closed Lost	Venue Sourcing	3850	Price / budget
+O50056	L100389	A20056	2024-03-14	2024-06-02	Closed Won	Full Event Management Suite	96860	
+O50057	L100394	A20057	2024-04-02	2024-08-23	Closed Won	Venue Sourcing + Hotel Group Booking	120060	
+O50058	L100396		2024-03-19	2024-03-07	Closed Lost	Venue Sourcing	3810	Price / budget
+O50059	L100404	A20059	2024-03-26	2024-06-14	Closed Won	Venue Sourcing + Hotel Group Booking	31130	
+O50060	L100405		2024-03-17	2024-04-15	Closed Lost	Venue Sourcing	10290	Chose competitor
+O50061	L100417		2024-04-11	2024-05-15	Closed Lost	Venue Sourcing + Hotel Group Booking	13370	Chose competitor
+O50062	L100419		2024-03-31	2024-07-21	Closed Lost	Venue Sourcing + Hotel Group Booking	84200	Procurement / compliance
+O50063	L100424		2024-03-29	2024-04-17	Closed Lost	Venue Sourcing + Hotel Group Booking	5640	Price / budget
+O50064	L100426	A20064	2024-04-05	2024-08-24	Closed Won	Full Event Management Suite	84480	
+O50065	L100427	A20065	2024-04-02	2024-04-29	Closed Won	Venue Sourcing + Hotel Group Booking	5000	
+O50066	L100444		2024-04-05	2024-05-15	Closed Lost	Venue Sourcing	11010	Chose competitor
+O50067	L100452		2024-04-16	2024-09-08	Closed Lost	Venue Sourcing	78540	Price / budget
+O50068	L100461		2024-04-22	2024-05-18	Closed Lost	Venue Sourcing	3570	No decision
+O50069	L100469	A20069	2024-04-02	2024-06-14	Closed Won	Venue Sourcing + Hotel Group Booking	16310	
+O50070	L100474		2024-04-15	2024-05-05	Closed Lost	Venue Sourcing	5190	Chose competitor
+O50071	L100484		2024-04-11	2024-06-19	Closed Lost	Venue Sourcing	69790	Procurement / compliance
+O50072	L100505	A20072	2024-04-10	2024-05-30	Closed Won	Venue Sourcing + Hotel Group Booking	15760	
+O50073	L100520		2024-04-21	2024-05-20	Closed Lost	Venue Sourcing	4020	Price / budget
+O50074	L100530		2024-04-06	2024-07-12	Closed Lost	Venue Sourcing	72680	Procurement / compliance
+O50075	L100533		2024-04-03	2024-08-19	Closed Lost	Venue Sourcing + Hotel Group Booking	57550	No decision
+O50076	L100541	A20076	2024-04-14	2024-07-02	Closed Won	Venue Sourcing	13660	
+O50077	L100560	A20077	2024-04-24	2024-05-31	Closed Won	Venue Sourcing + Hotel Group Booking	27780	
+O50078	L100566	A20078	2024-05-13	2024-07-13	Closed Won	Full Event Management Suite	28600	
+O50079	L100584		2024-05-10	2024-09-23	Closed Lost	Full Event Management Suite	131320	No decision
+O50080	L100612	A20080	2024-05-10	2024-07-25	Closed Won	Venue Sourcing + Hotel Group Booking	10060	
+O50081	L100621	A20081	2024-05-19	2024-07-05	Closed Won	Venue Sourcing	16400	
+O50082	L100637		2024-04-30	2024-09-12	Closed Lost	Full Event Management Suite	57000	Price / budget
+O50083	L100652		2024-05-23	2024-08-06	Closed Lost	Venue Sourcing + Hotel Group Booking	65720	Chose competitor
+O50084	L100660		2024-05-11	2024-09-23	Closed Lost	Venue Sourcing	33740	Missing feature
+O50085	L100664	A20085	2024-05-14	2024-06-26	Closed Won	Venue Sourcing	17830	
+O50086	L100673		2024-05-08	2024-06-05	Closed Lost	Venue Sourcing	3940	Price / budget
+O50087	L100682		2024-05-15	2024-06-06	Closed Lost	Venue Sourcing	3630	Price / budget
+O50088	L100683		2024-05-06	2024-06-21	Closed Lost	Full Event Management Suite	27800	Price / budget
+O50089	L100684		2024-05-13	2024-07-18	Closed Lost	Venue Sourcing + Hotel Group Booking	55500	Missing feature
+O50090	L100694	A20090	2024-05-15	2024-07-30	Closed Won	Venue Sourcing + Hotel Group Booking	15260	
+O50091	L100695		2024-04-29	2024-07-07	Closed Lost	Venue Sourcing	42970	Missing feature
+O50092	L100705		2024-05-17	2024-06-07	Closed Lost	Venue Sourcing + Hotel Group Booking	3600	Price / budget
+O50093	L100718		2024-05-09	2024-06-29	Closed Lost	Venue Sourcing + Hotel Group Booking	23970	Timing / event cancelled
+O50094	L100723	A20094	2024-05-22	2024-07-03	Closed Won	Venue Sourcing + Hotel Group Booking	3990	
+O50095	L100733		2024-05-12	2024-06-17	Closed Lost	Venue Sourcing	3440	Price / budget
+O50096	L100735		2024-05-20	2024-06-29	Closed Lost	Full Event Management Suite	23920	Price / budget
+O50097	L100739		2024-05-08	2024-07-04	Closed Lost	Venue Sourcing	3470	Timing / event cancelled
+O50098	L100747		2024-05-26	2024-09-05	Closed Lost	Venue Sourcing + Hotel Group Booking	87410	No decision
+O50099	L100758		2024-06-08	2024-09-04	Closed Lost	Full Event Management Suite	52780	Missing feature
+O50100	L100777		2024-05-31	2024-07-24	Closed Lost	Venue Sourcing + Hotel Group Booking	7190	No decision
+O50101	L100783		2024-06-03	2024-07-29	Closed Lost	Venue Sourcing	12470	Missing feature
+O50102	L100797		2024-06-03	2024-06-23	Closed Lost	Venue Sourcing	6220	Price / budget
+O50103	L100803		2024-05-28	2024-06-30	Closed Lost	Full Event Management Suite	29780	No decision
+O50104	L100808		2024-06-07	2024-06-19	Closed Lost	Venue Sourcing	3210	Timing / event cancelled
+O50105	L100817		2024-06-05	2024-05-24	Closed Lost	Venue Sourcing	3070	Chose competitor
+O50106	L100827		2024-06-02	2024-07-03	Closed Lost	Venue Sourcing	16050	Price / budget
+O50107	L100848		2024-06-15	2024-07-22	Closed Lost	Venue Sourcing	3760	No decision
+O50108	L100850		2024-06-16	2024-10-03	Closed Lost	Venue Sourcing + Hotel Group Booking	45230	Missing feature
+O50109	L100864		2024-06-15	2024-08-04	Closed Lost	Full Event Management Suite	49300	Price / budget
+O50110	L100874		2024-06-26	2024-08-20	Closed Lost	Full Event Management Suite	69300	Procurement / compliance
+O50111	L100880		2024-06-12	2024-07-14	Closed Lost	Venue Sourcing	4610	Price / budget
+O50112	L100881		2024-06-05	2024-07-17	Closed Lost	Venue Sourcing	3760	Price / budget
+O50113	L100885		2024-06-08	2024-07-18	Closed Lost	Full Event Management Suite	79200	Chose competitor
+O50114	L100897	A20114	2024-06-22	2024-07-29	Closed Won	Venue Sourcing	5000	
+O50115	L100916		2024-06-18	2024-08-22	Closed Lost	Venue Sourcing + Hotel Group Booking	55950	Missing feature
+O50116	L100917		2024-07-01	2024-11-06	Closed Lost	Full Event Management Suite	49730	No decision
+O50117	L100920		2024-06-15	2024-09-10	Closed Lost	Venue Sourcing + Hotel Group Booking	50980	No decision
+O50118	L100922		2024-06-18	2024-08-01	Closed Lost	Venue Sourcing	4860	Price / budget
+O50119	L100928		2024-06-17	2024-12-19	Closed Lost	Venue Sourcing + Hotel Group Booking	112830	Chose competitor
+O50120	L100930		2024-06-16	2024-08-08	Closed Lost	Venue Sourcing + Hotel Group Booking	3950	Timing / event cancelled
+O50121	L100948		2024-07-09	2024-09-06	Closed Lost	Venue Sourcing	8920	Timing / event cancelled
+O50122	L100951		2024-07-07	2024-08-05	Closed Lost	Venue Sourcing	3230	Chose competitor
+O50123	L100952		2024-06-24	2024-08-16	Closed Lost	Venue Sourcing + Hotel Group Booking	19790	Chose competitor
+O50124	L100953	A20124	2024-06-17	2024-07-02	Closed Won	Venue Sourcing	3550	
+O50125	L100961		2024-06-12	2024-08-28	Closed Lost	Full Event Management Suite	18070	Timing / event cancelled
+O50126	L100975	A20126	2024-07-09	2024-07-22	Closed Won	Venue Sourcing + Hotel Group Booking	5550	
+O50127	L100978	A20127	2024-07-09	2024-08-26	Closed Won	Full Event Management Suite	32770	
+O50128	L100982		2024-07-07	2024-08-21	Closed Lost	Full Event Management Suite	26820	No decision
+O50129	L100991	A20129	2024-07-01	2024-08-11	Closed Won	Venue Sourcing + Hotel Group Booking	24820	
+O50130	L100993		2024-06-29	2024-11-13	Closed Lost	Venue Sourcing	25840	Chose competitor
+O50131	L101001		2024-07-05	2024-08-14	Closed Lost	Venue Sourcing + Hotel Group Booking	22700	Chose competitor
+O50132	L101008		2024-06-27	2024-12-08	Closed Lost	Full Event Management Suite	25150	Chose competitor
+O50133	L101028		2024-07-22	2024-08-15	Closed Lost	Venue Sourcing	8410	No decision
+O50134	L101029	A20134	2024-07-18	2024-12-08	Closed Won	Venue Sourcing + Hotel Group Booking	57300	
+O50135	L101036		2024-07-18	2024-08-09	Closed Lost	Venue Sourcing	6730	Price / budget
+O50136	L101050		2024-07-18	2024-11-02	Closed Lost	Full Event Management Suite	75340	Chose competitor
+O50137	L101055		2024-07-20	2024-08-10	Closed Lost	Venue Sourcing	5220	Price / budget
+O50138	L101069	A20138	2024-07-26	2024-10-05	Closed Won	Venue Sourcing	33160	
+O50139	L101073	A20139	2024-07-30	2024-10-24	Closed Won	Venue Sourcing	74870	
+O50140	L101085		2024-07-17	2024-11-15	Closed Lost	Full Event Management Suite	35720	Price / budget
+O50141	L101088		2024-07-23	2024-09-22	Closed Lost	Full Event Management Suite	61610	Missing feature
+O50142	L101100	A20142	2024-08-09	2024-12-14	Closed Won	Venue Sourcing	18950	
+O50143	L101113	A20143	2024-08-12	2024-09-26	Closed Won	Venue Sourcing + Hotel Group Booking	23750	
+O50144	L101114		2024-08-14	2024-09-13	Closed Lost	Venue Sourcing	17380	Chose competitor
+O50145	L101115		2024-08-14	2024-10-12	Closed Lost	Venue Sourcing + Hotel Group Booking	11670	Chose competitor
+O50146	L101138		2024-07-23	2024-08-20	Closed Lost	Venue Sourcing	2700	Chose competitor
+O50147	L101172		2024-08-22	2024-10-28	Closed Lost	Venue Sourcing	15470	Timing / event cancelled
+O50148	L101185		2024-08-13	2024-12-25	Closed Lost	Full Event Management Suite	79550	Procurement / compliance
+O50149	L101187		2024-08-26	2024-09-22	Closed Lost	Venue Sourcing	4360	Price / budget
+O50150	L101189		2024-08-28	2024-10-21	Closed Lost	Venue Sourcing	5230	Price / budget
+O50151	L101192		2024-09-06	2025-03-10	Closed Lost	Venue Sourcing + Hotel Group Booking	60650	Procurement / compliance
+O50152	L101201	A20152	2024-08-19	2024-10-12	Closed Won	Full Event Management Suite	24480	
+O50153	L101207		2024-08-09	2024-09-13	Closed Lost	Venue Sourcing + Hotel Group Booking	21930	Missing feature
+O50154	L101211		2024-08-30	2024-09-30	Closed Lost	Venue Sourcing + Hotel Group Booking	3510	Chose competitor
+O50155	L101213		2024-08-19	2024-11-02	Closed Lost	Full Event Management Suite	31710	No decision
+O50156	L101215		2024-09-08	2024-10-23	Closed Lost	Venue Sourcing	2730	Chose competitor
+O50157	L101218		2024-09-10	2024-10-04	Closed Lost	Venue Sourcing	6290	No decision
+O50158	L101219		2024-09-01	2024-10-05	Closed Lost	Venue Sourcing	2630	No decision
+O50159	L101229		2024-08-26	2024-10-23	Closed Lost	Venue Sourcing + Hotel Group Booking	66170	No decision
+O50160	L101241		2024-09-09	2024-10-14	Closed Lost	Venue Sourcing + Hotel Group Booking	4890	Price / budget
+O50161	L101245	A20161	2024-08-30	2024-11-01	Closed Won	Full Event Management Suite	24070	
+O50162	L101251		2024-09-16	2024-10-11	Closed Lost	Venue Sourcing	3940	Price / budget
+O50163	L101256		2024-09-07	2024-09-30	Closed Lost	Venue Sourcing + Hotel Group Booking	7110	Price / budget
+O50164	L101260	A20164	2024-09-17	2024-10-24	Closed Won	Venue Sourcing + Hotel Group Booking	3650	
+O50165	L101269		2024-09-16	2024-10-11	Closed Lost	Venue Sourcing	3820	No decision
+O50166	L101272		2024-09-12	2024-11-21	Closed Lost	Full Event Management Suite	35110	No decision
+O50167	L101276		2024-09-09	2024-11-17	Closed Lost	Venue Sourcing + Hotel Group Booking	15040	No decision
+O50168	L101289		2024-09-05	2024-11-22	Closed Lost	Full Event Management Suite	65680	No decision
+O50169	L101290		2024-09-15	2024-12-03	Closed Lost	Venue Sourcing	96370	Missing feature
+O50170	L101295		2024-09-23	2024-11-01	Closed Lost	Venue Sourcing + Hotel Group Booking	12890	Price / budget
+O50171	L101300		2024-09-22	2024-10-26	Closed Lost	Venue Sourcing + Hotel Group Booking	6140	No decision
+O50172	L101303		2024-09-14	2024-10-15	Closed Lost	Venue Sourcing	2430	Chose competitor
+O50173	L101344		2024-09-12	2024-11-20	Closed Lost	Venue Sourcing + Hotel Group Booking	93010	Procurement / compliance
+O50174	L101364		2024-10-07	2024-12-07	Closed Lost	Venue Sourcing	16900	Chose competitor
+O50175	L101374		2024-10-10	2024-11-05	Closed Lost	Venue Sourcing	5960	Price / budget
+O50176	L101380	A20176	2024-09-25	2024-12-02	Closed Won	Full Event Management Suite	69440	
+O50177	L101400		2024-10-03	2025-01-27	Closed Lost	Venue Sourcing	49770	Procurement / compliance
+O50178	L101416		2024-10-15	2024-11-13	Closed Lost	Venue Sourcing	6140	No decision
+O50179	L101425		2024-10-06	2024-12-23	Closed Lost	Venue Sourcing + Hotel Group Booking	42740	Procurement / compliance
+O50180	L101436		2024-10-23	2025-04-11	Closed Lost	Venue Sourcing + Hotel Group Booking	34100	Missing feature
+O50181	L101442		2024-10-07	2024-12-03	Closed Lost	Venue Sourcing	54600	Procurement / compliance
+O50182	L101446		2024-10-16	2024-11-23	Closed Lost	Venue Sourcing	4700	Price / budget
+O50183	L101447		2024-10-09	2024-11-12	Closed Lost	Full Event Management Suite	19760	Price / budget
+O50184	L101451	A20184	2024-10-16	2024-12-28	Closed Won	Full Event Management Suite	83680	
+O50185	L101452	A20185	2024-10-05	2025-01-07	Closed Won	Venue Sourcing + Hotel Group Booking	58920	
+O50186	L101460	A20186	2024-10-26	2024-10-14	Closed Won	Full Event Management Suite	34110	
+O50187	L101477		2024-10-08	2024-11-24	Closed Lost	Venue Sourcing	15310	Chose competitor
+O50188	L101479	A20188	2024-10-09	2025-01-18	Closed Won	Venue Sourcing + Hotel Group Booking	11780	
+O50189	L101485	A20189	2024-10-12	2024-11-28	Closed Won	Venue Sourcing + Hotel Group Booking	13010	
+O50190	L101487	A20190	2024-10-26	2024-12-09	Closed Won	Venue Sourcing + Hotel Group Booking	25060	
+O50191	L101495		2024-10-24	2024-11-18	Closed Lost	Venue Sourcing	4410	Price / budget
+O50192	L101500	A20192	2024-11-03	2025-01-20	Closed Won	Venue Sourcing + Hotel Group Booking	11890	
+O50193	L101522	A20193	2024-10-23	2024-11-14	Closed Won	Venue Sourcing + Hotel Group Booking	3590	
+O50194	L101524		2024-10-15	2024-12-26	Closed Lost	Venue Sourcing	11430	No decision
+O50195	L101558		2024-11-11	2024-12-23	Closed Lost	Venue Sourcing + Hotel Group Booking	55490	Missing feature
+O50196	L101565		2024-10-23	2025-01-03	Closed Lost	Full Event Management Suite	19150	Chose competitor
+O50197	L101572	A20197	2024-10-25	2024-11-22	Closed Won	Venue Sourcing	5720	
+O50198	L101580	A20198	2024-11-04	2025-01-17	Closed Won	Venue Sourcing	49300	
+O50199	L101587	A20199	2024-11-07	2024-12-20	Closed Won	Venue Sourcing	22700	
+O50200	L101590	A20200	2024-10-26	2024-12-26	Closed Won	Venue Sourcing	19970	
+O50201	L101594		2024-11-10	2025-01-11	Closed Lost	Venue Sourcing	11430	Chose competitor
+O50202	L101596		2024-11-09	2025-01-11	Closed Lost	Venue Sourcing + Hotel Group Booking	148300	Missing feature
+O50203	L101599		2024-10-25	2024-12-08	Closed Lost	Venue Sourcing + Hotel Group Booking	3830	Price / budget
+O50204	L101601		2024-11-03	2025-01-28	Closed Lost	Full Event Management Suite	90350	Procurement / compliance
+O50205	L101602	A20205	2024-10-27	2024-12-12	Closed Won	Full Event Management Suite	77850	
+O50206	L101613	A20206	2024-11-15	2024-12-22	Closed Won	Venue Sourcing + Hotel Group Booking	6440	
+O50207	L101617	A20207	2024-11-16	2024-12-24	Closed Won	Venue Sourcing	23650	
+O50208	L101630		2024-11-06	2024-12-05	Closed Lost	Venue Sourcing	6250	Price / budget
+O50209	L101635		2024-11-05	2025-03-07	Closed Lost	Venue Sourcing + Hotel Group Booking	92420	No decision
+O50210	L101638	A20210	2024-11-16	2024-12-02	Closed Won	Venue Sourcing + Hotel Group Booking	8360	
+O50211	L101640	A20211	2024-11-13	2024-12-17	Closed Won	Venue Sourcing	13080	
+O50212	L101647		2024-11-02	2025-02-14	Closed Lost	Full Event Management Suite	22670	Chose competitor
+O50213	L101649		2024-11-13	2025-02-15	Closed Lost	Venue Sourcing + Hotel Group Booking	23010	Missing feature
+O50214	L101678	A20214	2024-10-31	2025-01-03	Closed Won	Venue Sourcing	8510	
+O50215	L101684		2024-11-11	2025-04-03	Closed Lost	Venue Sourcing	54740	Chose competitor
+O50216	L101687		2024-11-04	2024-12-15	Closed Lost	Venue Sourcing + Hotel Group Booking	21370	Chose competitor
+O50217	L101689		2024-11-06	2024-12-04	Closed Lost	Venue Sourcing + Hotel Group Booking	10460	No decision
+O50218	L101693	A20218	2024-11-09	2025-01-09	Closed Won	Venue Sourcing	10210	
+O50219	L101711		2024-11-15	2025-02-04	Closed Lost	Venue Sourcing + Hotel Group Booking	49910	Price / budget
+O50220	L101721		2024-11-22	2025-04-07	Closed Lost	Venue Sourcing	41420	Chose competitor
+O50221	L101733		2024-11-09	2025-03-05	Closed Lost	Full Event Management Suite	151810	Chose competitor
+O50222	L101738	A20222	2024-11-11	2025-01-25	Closed Won	Venue Sourcing + Hotel Group Booking	40090	
+O50223	L101743		2024-11-17	2024-12-26	Closed Lost	Venue Sourcing + Hotel Group Booking	18650	No decision
+O50224	L101753		2024-11-29	2025-04-21	Closed Lost	Venue Sourcing + Hotel Group Booking	107730	Procurement / compliance
+O50225	L101760		2024-11-18	2025-02-03	Closed Lost	Venue Sourcing	11710	Price / budget
+O50226	L101768		2024-11-21	2024-12-12	Closed Lost	Venue Sourcing	4140	No decision
+O50227	L101769		2024-11-24	2025-01-28	Closed Lost	Venue Sourcing	7840	Missing feature
+O50228	L101771		2024-11-15	2025-04-07	Closed Lost	Venue Sourcing	33080	Missing feature
+O50229	L101776		2024-11-23	2024-12-28	Closed Lost	Venue Sourcing	17940	Price / budget
+O50230	L101777	A20230	2024-11-27	2024-12-29	Closed Won	Venue Sourcing	29800	
+O50231	L101791	A20231	2024-12-05	2025-01-06	Closed Won	Full Event Management Suite	19020	
+O50232	L101795		2024-12-02	2025-01-24	Closed Lost	Venue Sourcing	17300	Missing feature
+O50233	L101800	A20233	2024-11-18	2024-12-25	Closed Won	Venue Sourcing + Hotel Group Booking	20340	
+O50234	L101812		2024-11-20	2025-01-18	Closed Lost	Venue Sourcing + Hotel Group Booking	51120	Chose competitor
+O50235	L101816	A20235	2024-11-25	2025-03-19	Closed Won	Full Event Management Suite	65900	
+O50236	L101820		2024-12-18	2025-04-17	Closed Lost	Venue Sourcing	41820	Procurement / compliance
+O50237	L101835		2024-11-30	2024-12-27	Closed Lost	Venue Sourcing	4880	Price / budget
+O50238	L101838		2024-12-06	2024-11-24	Closed Lost	Full Event Management Suite	40050	Chose competitor
+O50239	L101852		2024-12-22	2025-03-27	Closed Lost	Venue Sourcing	62060	Procurement / compliance
+O50240	L101856		2024-12-18	2025-01-25	Closed Lost	Venue Sourcing + Hotel Group Booking	9700	Chose competitor
+O50241	L101858		2024-12-12	2025-01-03	Closed Lost	Venue Sourcing	4620	No decision
+O50242	L101866	A20242	2024-12-12	2025-01-14	Closed Won	Full Event Management Suite	0	
+O50243	L101874		2024-12-13	2025-02-06	Closed Lost	Venue Sourcing	19750	No decision
+O50244	L101879		2024-12-23	2025-01-07	Closed Lost	Venue Sourcing	5530	No decision
+O50245	L101881		2024-12-28	2025-01-26	Closed Lost	Venue Sourcing	8770	Timing / event cancelled
+O50246	L101896		2024-12-25	2025-02-06	Closed Lost	Venue Sourcing + Hotel Group Booking	5840	Timing / event cancelled
+O50247	L101897		2024-12-19	2024-12-07	Closed Lost	Venue Sourcing + Hotel Group Booking	15340	Chose competitor
+O50248	L101909	A20248	2024-12-29	2025-02-12	Closed Won	Venue Sourcing	14560	
+O50249	L101914		2024-12-18	2025-02-04	Closed Lost	Venue Sourcing	8260	Timing / event cancelled
+O50250	L101916		2025-01-05	2025-03-02	Closed Lost	Full Event Management Suite	45830	Price / budget
+O50251	L101933	A20251	2024-12-20	2025-03-13	Closed Won	Venue Sourcing + Hotel Group Booking	51880	
+O50252	L101940		2024-12-30	2025-01-26	Closed Lost	Venue Sourcing	4770	Timing / event cancelled
+O50253	L101942		2024-12-28	2025-02-03	Closed Lost	Venue Sourcing + Hotel Group Booking	7910	Price / budget
+O50254	L101943	A20254	2025-01-08	2025-03-11	Closed Won	Venue Sourcing + Hotel Group Booking	14290	
+O50255	L101954		2024-12-28	2025-04-01	Closed Lost	Venue Sourcing + Hotel Group Booking	44240	Chose competitor
+O50256	L101961	A20256	2025-01-03	2025-03-22	Closed Won	Venue Sourcing + Hotel Group Booking	15380	
+O50257	L101971		2025-01-15	2025-04-05	Closed Lost	Full Event Management Suite	47070	Chose competitor
+O50258	L101973		2025-01-14	2025-03-23	Closed Lost	Venue Sourcing + Hotel Group Booking	26690	Price / budget
+O50259	L102003		2025-02-12	2025-03-24	Closed Lost	Venue Sourcing + Hotel Group Booking	12430	Chose competitor
+O50260	L102017	A20260	2025-01-15	2025-05-18	Closed Won	Venue Sourcing	31930	
+O50261	L102029	A20261	2025-01-15	2025-02-18	Closed Won	Venue Sourcing	5910	
+O50262	L102030	A20262	2025-02-01	2025-03-02	Closed Won	Venue Sourcing	8790	
+O50263	L102033		2025-02-02	2025-02-25	Closed Lost	Venue Sourcing	5500	No decision
+O50264	L102041		2025-01-31	2025-01-19	Closed Lost	Venue Sourcing	3920	Chose competitor
+O50265	L102054		2025-01-25	2025-03-06	Closed Lost	Full Event Management Suite	22230	Missing feature
+O50266	L102057	A20266	2025-02-15	2025-05-06	Closed Won	Venue Sourcing	15070	
+O50267	L102059		2025-01-29	2025-06-28	Closed Lost	Venue Sourcing	48490	Missing feature
+O50268	L102068	A20268	2025-01-17	2025-04-11	Closed Won	Venue Sourcing	31910	
+O50269	L102096		2025-02-15	2025-05-06	Closed Lost	Venue Sourcing + Hotel Group Booking	77740	Missing feature
+O50270	L102098		2025-01-27	2025-02-13	Closed Lost	Venue Sourcing	3270	Chose competitor
+O50271	L102104		2025-02-26	2025-07-29	Closed Lost	Full Event Management Suite	58410	Chose competitor
+O50272	L102106		2025-01-22	2025-04-11	Closed Lost	Venue Sourcing	41640	Price / budget
+O50273	L102111		2025-02-07	2025-05-02	Closed Lost	Venue Sourcing + Hotel Group Booking	70580	No decision
+O50274	L102115	A20274	2025-02-08	2025-03-28	Closed Won	Full Event Management Suite	25010	
+O50275	L102120	A20275	2025-02-16	2025-03-13	Closed Won	Venue Sourcing	5230	
+O50276	L102132		2025-02-13	2025-05-04	Closed Lost	Venue Sourcing + Hotel Group Booking	26820	Procurement / compliance
+O50277	L102134		2025-02-08	2025-04-09	Closed Lost	Venue Sourcing + Hotel Group Booking	147720	Price / budget
+O50278	L102137		2025-01-28	2025-04-27	Closed Lost	Full Event Management Suite	94470	Procurement / compliance
+O50279	L102138		2025-02-05	2025-03-16	Closed Lost	Venue Sourcing	5110	Price / budget
+O50280	L102142		2025-02-13	2025-07-12	Closed Lost	Venue Sourcing	41970	Chose competitor
+O50281	L102146		2025-02-03	2025-05-23	Closed Lost	Venue Sourcing	21100	Procurement / compliance
+O50282	L102151		2025-02-03	2025-03-06	Closed Lost	Venue Sourcing	3790	Price / budget
+O50283	L102156		2025-02-12	2025-01-31	Closed Lost	Venue Sourcing + Hotel Group Booking	108450	Price / budget
+O50284	L102160		2025-02-16	2025-05-30	Closed Lost	Venue Sourcing + Hotel Group Booking	104820	Missing feature
+O50285	L102167		2025-02-21	2025-03-18	Closed Lost	Venue Sourcing	4330	Chose competitor
+O50286	L102168		2025-02-13	2025-06-02	Closed Lost	Venue Sourcing	110880	Price / budget
+O50287	L102172	A20287	2025-02-06	2025-06-20	Closed Won	Venue Sourcing	65190	
+O50288	L102173		2025-02-13	2025-03-19	Closed Lost	Venue Sourcing	5920	Price / budget
+O50289	L102175		2025-02-25	2025-05-31	Closed Lost	Full Event Management Suite	128330	Chose competitor
+O50290	L102179		2025-02-02	2025-02-21	Closed Lost	Venue Sourcing	3670	Price / budget
+O50291	L102189	A20291	2025-02-12	2025-06-26	Closed Won	Venue Sourcing + Hotel Group Booking	82640	
+O50292	L102194	A20292	2025-02-03	2025-04-20	Closed Won	Venue Sourcing + Hotel Group Booking	82520	
+O50293	L102197		2025-02-14	2025-05-17	Closed Lost	Venue Sourcing	47280	Procurement / compliance
+O50294	L102203	A20294	2025-02-13	2025-05-22	Closed Won	Venue Sourcing	35000	
+O50295	L102209	A20295	2025-02-19	2025-05-15	Closed Won	Venue Sourcing	7650	
+O50296	L102212		2025-02-11	2025-03-04	Closed Lost	Venue Sourcing	5850	Chose competitor
+O50297	L102219		2025-02-12	2025-03-22	Closed Lost	Venue Sourcing + Hotel Group Booking	18950	No decision
+O50298	L102233		2025-02-21	2025-05-15	Closed Lost	Venue Sourcing + Hotel Group Booking	72720	Chose competitor
+O50299	L102238		2025-03-07	2025-06-03	Closed Lost	Full Event Management Suite	101870	Procurement / compliance
+O50300	L102250	A20300	2025-02-18	2025-05-05	Closed Won	Full Event Management Suite	12570	
+O50301	L102263	A20301	2025-02-24	2025-08-22	Closed Won	Venue Sourcing + Hotel Group Booking	107830	
+O50302	L102274		2025-02-18	2025-03-17	Closed Lost	Venue Sourcing + Hotel Group Booking	4730	Chose competitor
+O50303	L102280		2025-02-24	2025-04-22	Closed Lost	Venue Sourcing	45960	No decision
+O50304	L102289	A20304	2025-02-16	2025-06-09	Closed Won	Full Event Management Suite	74680	
+O50305	L102290		2025-03-05	2025-06-12	Closed Lost	Venue Sourcing	76500	Missing feature
+O50306	L102301		2025-03-01	2025-04-29	Closed Lost	Full Event Management Suite	32880	Chose competitor
+O50307	L102307		2025-02-16	2025-03-30	Closed Lost	Full Event Management Suite	30390	No decision
+O50308	L102312		2025-02-25	2025-04-23	Closed Lost	Full Event Management Suite	27190	Chose competitor
+O50309	L102313		2025-02-21	2025-04-13	Closed Lost	Venue Sourcing + Hotel Group Booking	20770	Price / budget
+O50310	L102327	A20310	2025-02-28	2025-07-26	Closed Won	Full Event Management Suite	100270	
+O50311	L102339		2025-02-10	2025-04-02	Closed Lost	Venue Sourcing + Hotel Group Booking	25810	No decision
+O50312	L102350		2025-03-15	2025-04-10	Closed Lost	Venue Sourcing + Hotel Group Booking	4720	Price / budget
+O50313	L102379	A20313	2025-03-03	2025-05-02	Closed Won	Full Event Management Suite	28300	
+O50314	L102384		2025-02-28	2025-03-28	Closed Lost	Full Event Management Suite	39560	Price / budget
+O50315	L102385	A20315	2025-03-20	2025-04-14	Closed Won	Venue Sourcing	5520	
+O50316	L102401		2025-03-03	2025-05-02	Closed Lost	Venue Sourcing + Hotel Group Booking	25410	Missing feature
+O50317	L102420		2025-03-11	2025-04-12	Closed Lost	Full Event Management Suite	29400	Price / budget
+O50318	L102433		2025-03-08	2025-03-26	Closed Lost	Venue Sourcing	5140	Price / budget
+O50319	L102434		2025-03-27	2025-07-09	Closed Lost	Venue Sourcing + Hotel Group Booking	51270	Missing feature
+O50320	L102436		2025-03-01	2025-05-05	Closed Lost	Venue Sourcing + Hotel Group Booking	16100	Missing feature
+O50321	L102437	A20321	2025-03-14	2025-04-04	Closed Won	Venue Sourcing	8910	
+O50322	L102472		2025-03-06	2025-04-14	Closed Lost	Venue Sourcing	4400	No decision
+O50323	L102474		2025-03-21	2025-04-25	Closed Lost	Full Event Management Suite	16060	No decision
+O50324	L102475		2025-03-11	2025-04-12	Closed Lost	Venue Sourcing	4490	Chose competitor
+O50325	L102489		2025-03-26	2025-06-20	Closed Lost	Venue Sourcing + Hotel Group Booking	12180	No decision
+O50326	L102494	A20326	2025-03-16	2025-03-04	Closed Won	Venue Sourcing + Hotel Group Booking	16990	
+O50327	L102501	A20327	2025-03-22	2025-04-20	Closed Won	Venue Sourcing	23260	
+O50328	L102507		2025-03-21	2025-07-11	Closed Lost	Venue Sourcing	57810	Chose competitor
+O50329	L102517	A20329	2025-04-08	2025-06-08	Closed Won	Full Event Management Suite	76290	
+O50330	L102528		2025-03-26	2025-06-26	Closed Lost	Venue Sourcing	22770	Missing feature
+O50331	L102538		2025-04-10	2025-06-07	Closed Lost	Full Event Management Suite	23840	Missing feature
+O50332	L102541	A20332	2025-04-07	2025-07-17	Closed Won	Full Event Management Suite	105540	
+O50333	L102543	A20333	2025-03-21	2025-05-27	Closed Won	Full Event Management Suite	40190	
+O50334	L102545		2025-03-31	2025-06-18	Closed Lost	Venue Sourcing + Hotel Group Booking	32510	No decision
+O50335	L102558		2025-03-20	2025-06-08	Closed Lost	Full Event Management Suite	46240	Chose competitor
+O50336	L102566		2025-03-23	2025-04-17	Closed Lost	Venue Sourcing + Hotel Group Booking	3800	No decision
+O50337	L102578		2025-04-01	2025-07-24	Closed Lost	Venue Sourcing	18080	No decision
+O50338	L102594	A20338	2025-04-10	2025-07-26	Closed Won	Venue Sourcing + Hotel Group Booking	61150	
+O50339	L102600		2025-03-21	2025-05-31	Closed Lost	Full Event Management Suite	59400	Price / budget
+O50340	L102607	A20340	2025-03-23	2025-05-18	Closed Won	Full Event Management Suite	-5600	
+O50341	L102613		2025-03-27	2025-06-06	Closed Lost	Full Event Management Suite	20940	Chose competitor
+O50342	L102628		2025-03-22	2025-08-28	Closed Lost	Venue Sourcing + Hotel Group Booking	128200	Missing feature
+O50343	L102633	A20343	2025-04-07	2025-07-25	Closed Won	Full Event Management Suite	22260	
+O50344	L102635	A20344	2025-04-03	2025-08-14	Closed Won	Venue Sourcing + Hotel Group Booking	84810	
+O50345	L102651		2025-04-07	2025-08-30	Closed Lost	Venue Sourcing + Hotel Group Booking	26910	Timing / event cancelled
+O50346	L102652	A20346	2025-04-12	2025-08-12	Closed Won	Venue Sourcing + Hotel Group Booking	38990	
+O50347	L102659		2025-04-21	2025-06-12	Closed Lost	Full Event Management Suite	28540	Timing / event cancelled
+O50348	L102674		2025-04-21	2025-05-15	Closed Lost	Venue Sourcing	4850	Price / budget
+O50349	L102675	A20349	2025-04-09	2025-06-01	Closed Won	Venue Sourcing + Hotel Group Booking	19600	
+O50350	L102682		2025-04-15	2025-05-17	Closed Lost	Venue Sourcing	4310	Price / budget
+O50351	L102684		2025-04-08	2025-05-05	Closed Lost	Venue Sourcing	3400	Price / budget
+O50352	L102690		2025-04-27	2025-05-27	Closed Lost	Venue Sourcing + Hotel Group Booking	21610	No decision
+O50353	L102697		2025-05-01	2025-07-10	Closed Lost	Venue Sourcing + Hotel Group Booking	111040	Procurement / compliance
+O50354	L102699		2025-04-27	2025-04-15	Closed Lost	Venue Sourcing + Hotel Group Booking	62690	Price / budget
+O50355	L102713		2025-04-20	2025-11-21	Closed Lost	Full Event Management Suite	59120	Procurement / compliance
+O50356	L102716		2025-04-04	2025-07-20	Closed Lost	Venue Sourcing	77710	Procurement / compliance
+O50357	L102718		2025-05-04	2025-06-13	Closed Lost	Venue Sourcing	3260	Price / budget
+O50358	L102727		2025-04-18	2025-05-25	Closed Lost	Venue Sourcing	6290	Price / budget
+O50359	L102737	A20359	2025-04-25	2025-08-26	Closed Won	Full Event Management Suite	51860	
+O50360	L102738		2025-04-12	2025-05-29	Closed Lost	Venue Sourcing + Hotel Group Booking	29160	Timing / event cancelled
+O50361	L102740		2025-04-10	2025-03-29	Closed Lost	Venue Sourcing	3770	Timing / event cancelled
+O50362	L102743		2025-05-04	2025-07-22	Closed Lost	Full Event Management Suite	83480	Missing feature
+O50363	L102770		2025-04-26	2025-05-05	Closed Lost	Venue Sourcing	7170	Chose competitor
+O50364	L102779	A20364	2025-04-10	2025-05-30	Closed Won	Venue Sourcing	6060	
+O50365	L102803		2025-04-22	2025-07-01	Closed Lost	Venue Sourcing	11520	No decision
+O50366	L102815		2025-04-22	2025-08-03	Closed Lost	Venue Sourcing	14680	Price / budget
+O50367	L102820		2025-04-27	2025-06-22	Closed Lost	Venue Sourcing + Hotel Group Booking	21310	No decision
+O50368	L102821		2025-04-29	2025-06-30	Closed Lost	Venue Sourcing + Hotel Group Booking	6930	No decision
+O50369	L102822	A20369	2025-04-27	2025-06-17	Closed Won	Full Event Management Suite	14770	
+O50370	L102834		2025-04-28	2025-08-03	Closed Lost	Venue Sourcing + Hotel Group Booking	71830	Missing feature
+O50371	L102839		2025-05-08	2025-06-07	Closed Lost	Venue Sourcing + Hotel Group Booking	8220	No decision
+O50372	L102842		2025-04-26	2025-06-09	Closed Lost	Venue Sourcing	3260	No decision
+O50373	L102845		2025-05-03	2025-06-05	Closed Lost	Venue Sourcing	5170	Timing / event cancelled
+O50374	L102858		2025-05-09	2025-07-22	Closed Lost	Venue Sourcing	11490	Chose competitor
+O50375	L102863		2025-05-15	2025-07-07	Closed Lost	Venue Sourcing	12450	Missing feature
+O50376	L102865		2025-05-01	2025-08-10	Closed Lost	Venue Sourcing	32600	No decision
+O50377	L102871		2025-05-12	2025-06-14	Closed Lost	Venue Sourcing + Hotel Group Booking	8120	Chose competitor
+O50378	L102904		2025-04-30	2025-06-02	Closed Lost	Venue Sourcing	24590	Chose competitor
+O50379	L102906		2025-05-21	2025-09-19	Closed Lost	Full Event Management Suite	66310	Chose competitor
+O50380	L102910		2025-05-02	2025-06-07	Closed Lost	Venue Sourcing + Hotel Group Booking	12870	No decision
+O50381	L102917	A20381	2025-05-08	2025-05-25	Closed Won	Venue Sourcing	5410	
+O50382	L102924	A20382	2025-04-29	2025-08-22	Closed Won	Venue Sourcing	28430	
+O50383	L102925		2025-05-12	2025-06-20	Closed Lost	Full Event Management Suite	26410	Missing feature
+O50384	L102930		2025-05-25	2025-10-10	Closed Lost	Full Event Management Suite	89360	Chose competitor
+O50385	L102935		2025-05-16	2025-06-29	Closed Lost	Venue Sourcing + Hotel Group Booking	3110	Price / budget
+O50386	L102937		2025-06-04	2025-08-17	Closed Lost	Venue Sourcing	14970	Price / budget
+O50387	L102940		2025-05-15	2025-07-14	Closed Lost	Venue Sourcing	78230	Chose competitor
+O50388	L102958	A20388	2025-05-19	2025-06-17	Closed Won	Venue Sourcing + Hotel Group Booking	4610	
+O50389	L102988	A20389	2025-05-15	2025-07-07	Closed Won	Full Event Management Suite	29490	
+O50390	L102991		2025-05-27	2025-08-12	Closed Lost	Venue Sourcing + Hotel Group Booking	64060	Price / budget
+O50391	L102994		2025-06-01	2025-08-02	Closed Lost	Full Event Management Suite	90480	Chose competitor
+O50392	L102996	A20392	2025-06-02	2025-07-10	Closed Won	Venue Sourcing + Hotel Group Booking	16010	
+O50393	L102997		2025-05-26	2025-10-07	Closed Lost	Full Event Management Suite	165260	Price / budget
+O50394	L103000		2025-05-31	2025-08-17	Closed Lost	Venue Sourcing	44460	Procurement / compliance
+O50395	L103009	A20395	2025-06-02	2025-08-04	Closed Won	Venue Sourcing	12280	
+O50396	L103019		2025-06-01	2025-08-25	Closed Lost	Venue Sourcing	96600	Chose competitor
+O50397	L103021	A20397	2025-06-13	2025-07-25	Closed Won	Full Event Management Suite	21610	
+O50398	L103027		2025-05-24	2025-06-23	Closed Lost	Venue Sourcing	5370	Price / budget
+O50399	L103033		2025-06-02	2025-06-18	Closed Lost	Venue Sourcing + Hotel Group Booking	3950	Price / budget
+O50400	L103035		2025-05-29	2025-08-04	Closed Lost	Full Event Management Suite	33870	Chose competitor
+O50401	L103037	A20401	2025-06-23	2025-08-16	Closed Won	Venue Sourcing	21830	
+O50402	L103040		2025-06-10	2025-10-05	Closed Lost	Venue Sourcing + Hotel Group Booking	31040	Chose competitor
+O50403	L103043		2025-06-13	2025-10-01	Closed Lost	Venue Sourcing + Hotel Group Booking	66550	Chose competitor
+O50404	L103051		2025-06-07	2025-08-13	Closed Lost	Venue Sourcing + Hotel Group Booking	13900	Chose competitor
+O50405	L103055		2025-06-09	2025-07-31	Closed Lost	Venue Sourcing	13450	No decision
+O50406	L103058		2025-05-30	2025-06-18	Closed Lost	Venue Sourcing	3740	Chose competitor
+O50407	L103068		2025-05-25	2025-09-03	Closed Lost	Venue Sourcing + Hotel Group Booking	20210	Chose competitor
+O50408	L103076		2025-06-08	2025-10-23	Closed Lost	Venue Sourcing	31400	No decision
+O50409	L103079	A20409	2025-06-06	2025-10-10	Closed Won	Venue Sourcing + Hotel Group Booking	46780	
+O50410	L103084		2025-05-29	2025-10-06	Closed Lost	Venue Sourcing + Hotel Group Booking	67530	No decision
+O50411	L103086	A20411	2025-06-03	2025-07-03	Closed Won	Full Event Management Suite	26930	
+O50412	L103104	A20412	2025-06-11	2025-07-14	Closed Won	Venue Sourcing	12600	
+O50413	L103106	A20413	2025-06-21	2025-08-05	Closed Won	Venue Sourcing	6140	
+O50414	L103127		2025-06-10	2025-07-31	Closed Lost	Venue Sourcing	58960	No decision
+O50415	L103132		2025-06-12	2025-08-26	Closed Lost	Full Event Management Suite	120200	Chose competitor
+O50416	L103133		2025-06-30	2025-08-11	Closed Lost	Venue Sourcing	5080	Chose competitor
+O50417	L103155	A20417	2025-06-25	2025-08-17	Closed Won	Full Event Management Suite	18990	
+O50418	L103159		2025-06-18	2025-07-14	Closed Lost	Venue Sourcing	6150	No decision
+O50419	L103160	A20419	2025-05-30	2025-07-26	Closed Won	Venue Sourcing + Hotel Group Booking	21470	
+O50420	L103173	A20420	2025-06-20	2025-07-16	Closed Won	Venue Sourcing	3340	
+O50421	L103184	A20421	2025-06-22	2025-07-11	Closed Won	Venue Sourcing	-12400	
+O50422	L103185	A20422	2025-06-27	2025-07-15	Closed Won	Venue Sourcing	5330	
+O50423	L103203	A20423	2025-07-04	2025-10-15	Closed Won	Venue Sourcing + Hotel Group Booking	102060	
+O50424	L103207		2025-06-20	2025-10-03	Closed Lost	Full Event Management Suite	47280	No decision
+O50425	L103209	A20425	2025-06-09	2025-10-26	Closed Won	Venue Sourcing + Hotel Group Booking	69120	
+O50426	L103210		2025-06-12	2025-07-10	Closed Lost	Venue Sourcing	5690	Price / budget
+O50427	L103218		2025-06-28	2025-07-13	Closed Lost	Venue Sourcing	4270	Chose competitor
+O50428	L103235		2025-07-08	2025-07-27	Closed Lost	Venue Sourcing	3380	No decision
+O50429	L103239		2025-06-22	2025-07-21	Closed Lost	Venue Sourcing	4530	Price / budget
+O50430	L103240		2025-07-03	2025-08-06	Closed Lost	Venue Sourcing	8070	Chose competitor
+O50431	L103247		2025-07-05	2025-08-27	Closed Lost	Venue Sourcing + Hotel Group Booking	4400	Price / budget
+O50432	L103253		2025-07-01	2025-07-26	Closed Lost	Venue Sourcing	4490	Price / budget
+O50433	L103259		2025-06-24	2025-08-26	Closed Lost	Venue Sourcing + Hotel Group Booking	30160	Chose competitor
+O50434	L103267	A20434	2025-07-08	2025-08-08	Closed Won	Venue Sourcing	3830	
+O50435	L103275		2025-07-06	2025-12-09	Closed Lost	Venue Sourcing + Hotel Group Booking	57960	Chose competitor
+O50436	L103277	A20436	2025-07-16	2025-08-22	Closed Won	Venue Sourcing	6720	
+O50437	L103293		2025-07-17	2025-08-24	Closed Lost	Venue Sourcing + Hotel Group Booking	36280	Timing / event cancelled
+O50438	L103309		2025-07-12	2025-08-28	Closed Lost	Full Event Management Suite	31360	Chose competitor
+O50439	L103338		2025-07-15	2026-02-04	Closed Lost	Venue Sourcing	10060	Price / budget
+O50440	L103344	A20440	2025-07-17	2025-09-10	Closed Won	Full Event Management Suite	15930	
+O50441	L103346		2025-07-24	2025-10-29	Closed Lost	Full Event Management Suite	36470	Missing feature
+O50442	L103352		2025-07-27	2025-10-01	Closed Lost	Venue Sourcing	23790	No decision
+O50443	L103356	A20443	2025-08-03	2025-11-20	Closed Won	Venue Sourcing	74770	
+O50444	L103359		2025-08-11	2025-09-22	Closed Lost	Venue Sourcing + Hotel Group Booking	3240	Chose competitor
+O50445	L103361		2025-07-19	2025-08-05	Closed Lost	Venue Sourcing + Hotel Group Booking	7480	Timing / event cancelled
+O50446	L103368		2025-07-30	2025-08-28	Closed Lost	Venue Sourcing	6160	Chose competitor
+O50447	L103370		2025-07-24	2025-10-04	Closed Lost	Venue Sourcing + Hotel Group Booking	14850	Missing feature
+O50448	L103383		2025-08-01	2025-08-28	Closed Lost	Venue Sourcing	8010	Chose competitor
+O50449	L103386		2025-07-31	2025-09-12	Closed Lost	Venue Sourcing + Hotel Group Booking	16890	Chose competitor
+O50450	L103391		2025-08-06	2025-10-07	Closed Lost	Venue Sourcing	11010	No decision
+O50451	L103392	A20451	2025-08-09	2025-09-18	Closed Won	Full Event Management Suite	15520	
+O50452	L103393	A20452	2025-07-29	2025-09-05	Closed Won	Venue Sourcing	7760	
+O50453	L103394	A20453	2025-08-11	2025-09-21	Closed Won	Venue Sourcing	0	
+O50454	L103402		2025-08-19	2025-11-25	Closed Lost	Venue Sourcing + Hotel Group Booking	12110	Missing feature
+O50455	L103429		2025-08-25	2026-02-17	Closed Lost	Full Event Management Suite	90050	Procurement / compliance
+O50456	L103431	A20456	2025-08-15	2026-01-28	Closed Won	Venue Sourcing + Hotel Group Booking	97000	
+O50457	L103445	A20457	2025-08-27	2026-01-27	Closed Won	Venue Sourcing	37670	
+O50458	L103477		2025-09-04	2025-10-07	Closed Lost	Venue Sourcing	2750	Price / budget
+O50459	L103502		2025-09-12	2025-09-29	Closed Lost	Venue Sourcing	6700	Price / budget
+O50460	L103505		2025-08-24	2025-09-07	Closed Lost	Venue Sourcing	5590	No decision
+O50461	L103506	A20461	2025-08-28	2026-01-23	Closed Won	Venue Sourcing	61470	
+O50462	L103514	A20462	2025-09-06	2025-11-15	Closed Won	Full Event Management Suite	22860	
+O50463	L103524		2025-09-17	2025-09-05	Closed Lost	Venue Sourcing	11460	Price / budget
+O50464	L103525		2025-09-05	2025-10-04	Closed Lost	Venue Sourcing	5630	Price / budget
+O50465	L103533		2025-09-10	2025-11-21	Closed Lost	Venue Sourcing + Hotel Group Booking	34470	Chose competitor
+O50466	L103536		2025-09-11	2025-10-21	Closed Lost	Venue Sourcing	15450	No decision
+O50467	L103538		2025-09-23	2025-11-08	Closed Lost	Venue Sourcing	9230	Price / budget
+O50468	L103550		2025-08-29	2025-09-29	Closed Lost	Venue Sourcing + Hotel Group Booking	6060	Timing / event cancelled
+O50469	L103552	A20469	2025-09-07	2026-01-09	Closed Won	Full Event Management Suite	69150	
+O50470	L103559		2025-09-05	2025-10-07	Closed Lost	Venue Sourcing + Hotel Group Booking	7440	Price / budget
+O50471	L103570		2025-09-12	2025-11-17	Closed Lost	Venue Sourcing	11240	Chose competitor
+O50472	L103571		2025-09-17	2025-09-05	Closed Lost	Full Event Management Suite	182470	Procurement / compliance
+O50473	L103574		2025-09-27	2025-12-01	Closed Lost	Venue Sourcing + Hotel Group Booking	26880	Chose competitor
+O50474	L103585		2025-09-16	2025-11-30	Closed Lost	Full Event Management Suite	26550	Chose competitor
+O50475	L103595		2025-10-02	2025-12-16	Closed Lost	Full Event Management Suite	87660	Chose competitor
+O50476	L103601		2025-09-21	2025-10-23	Closed Lost	Venue Sourcing	3210	Price / budget
+O50477	L103605		2025-09-21	2025-10-21	Closed Lost	Venue Sourcing	4950	Price / budget
+O50478	L103610	A20478	2025-09-25	2025-12-10	Closed Won	Venue Sourcing + Hotel Group Booking	17030	
+O50479	L103611		2025-10-10	2026-01-12	Closed Lost	Venue Sourcing + Hotel Group Booking	41790	Procurement / compliance
+O50480	L103627		2025-10-07	2025-11-06	Closed Lost	Venue Sourcing	3210	Price / budget
+O50481	L103631		2025-09-19	2025-11-16	Closed Lost	Venue Sourcing + Hotel Group Booking	13540	No decision
+O50482	L103633	A20482	2025-10-06	2025-12-30	Closed Won	Venue Sourcing + Hotel Group Booking	59300	
+O50483	L103644		2025-10-02	2025-12-13	Closed Lost	Venue Sourcing	8650	No decision
+O50484	L103646		2025-09-30	2026-01-28	Closed Lost	Full Event Management Suite	47650	Chose competitor
+O50485	L103647	A20485	2025-10-09	2025-11-13	Closed Won	Venue Sourcing	5800	
+O50486	L103649	A20486	2025-10-06	2025-10-18	Closed Won	Venue Sourcing	8250	
+O50487	L103650	A20487	2025-09-29	2025-10-17	Closed Won	Venue Sourcing	3500	
+O50488	L103683		2025-10-01	2025-11-28	Closed Lost	Venue Sourcing	11940	Missing feature
+O50489	L103711	A20489	2025-10-20	2025-12-07	Closed Won	Full Event Management Suite	14470	
+O50490	L103718		2025-10-11	2026-01-27	Closed Lost	Venue Sourcing	12950	Price / budget
+O50491	L103719		2025-10-01	2025-10-29	Closed Lost	Venue Sourcing	3920	Price / budget
+O50492	L103734		2025-10-02	2025-12-07	Closed Lost	Full Event Management Suite	29120	Chose competitor
+O50493	L103739	A20493	2025-10-09	2025-10-31	Closed Won	Venue Sourcing	3640	
+O50494	L103741	A20494	2025-10-12	2025-11-14	Closed Won	Venue Sourcing + Hotel Group Booking	26010	
+O50495	L103750		2025-10-28	2025-11-26	Closed Lost	Venue Sourcing	3270	Price / budget
+O50496	L103765		2025-10-14	2026-01-13	Closed Lost	Venue Sourcing	63650	Missing feature
+O50497	L103766		2025-10-12	2025-11-19	Closed Lost	Venue Sourcing + Hotel Group Booking	4690	Chose competitor
+O50498	L103773	A20498	2025-10-16	2025-12-27	Closed Won	Venue Sourcing + Hotel Group Booking	15760	
+O50499	L103776		2025-10-12	2025-11-05	Closed Lost	Venue Sourcing + Hotel Group Booking	5570	Price / budget
+O50500	L103779		2025-10-29	2025-12-09	Closed Lost	Venue Sourcing	4420	Chose competitor
+O50501	L103781		2025-10-22	2026-01-08	Closed Lost	Venue Sourcing	58050	Procurement / compliance
+O50502	L103789		2025-10-26	2026-02-10	Closed Lost	Venue Sourcing + Hotel Group Booking	73920	Chose competitor
+O50503	L103798		2025-10-22	2026-03-07	Closed Lost	Venue Sourcing + Hotel Group Booking	111300	No decision
+O50504	L103817		2025-11-07	2025-12-17	Closed Lost	Venue Sourcing	3510	No decision
+O50505	L103840	A20505	2025-11-05	2026-02-04	Closed Won	Full Event Management Suite	98180	
+O50506	L103845		2025-11-10	2025-12-06	Closed Lost	Venue Sourcing + Hotel Group Booking	5930	Chose competitor
+O50507	L103848	A20507	2025-10-17	2026-01-09	Closed Won	Venue Sourcing	28080	
+O50508	L103853		2025-10-23	2025-12-20	Closed Lost	Venue Sourcing + Hotel Group Booking	12630	No decision
+O50509	L103864		2025-11-03	2026-05-13	Closed Lost	Full Event Management Suite	170040	No decision
+O50510	L103865		2025-11-05	2026-01-02	Closed Lost	Venue Sourcing + Hotel Group Booking	79760	No decision
+O50511	L103868	A20511	2025-10-31	2025-12-07	Closed Won	Venue Sourcing	3090	
+O50512	L103869	A20512	2025-10-20	2025-12-21	Closed Won	Venue Sourcing	22900	
+O50513	L103875	A20513	2025-11-09	2026-02-01	Closed Won	Full Event Management Suite	80350	
+O50514	L103879		2025-11-06	2025-12-26	Closed Lost	Full Event Management Suite	89220	Missing feature
+O50515	L103881	A20515	2025-11-01	2026-01-01	Closed Won	Venue Sourcing	10390	
+O50516	L103886		2025-11-02	2026-01-14	Closed Lost	Venue Sourcing + Hotel Group Booking	13800	Missing feature
+O50517	L103902		2025-11-13	2026-03-11	Closed Lost	Full Event Management Suite	102250	No decision
+O50518	L103907		2025-11-02	2026-02-02	Closed Lost	Venue Sourcing	67610	Procurement / compliance
+O50519	L103909		2025-11-11	2026-02-16	Closed Lost	Full Event Management Suite	65760	Chose competitor
+O50520	L103915	A20520	2025-11-16	2025-12-29	Closed Won	Venue Sourcing	22870	
+O50521	L103917		2025-11-05	2026-03-25	Closed Lost	Venue Sourcing	59210	Procurement / compliance
+O50522	L103929	A20522	2025-11-11	2025-12-15	Closed Won	Venue Sourcing	5470	
+O50523	L103932		2025-11-01	2025-11-21	Closed Lost	Venue Sourcing + Hotel Group Booking	7240	No decision
+O50524	L103950		2025-11-18	2026-03-07	Closed Lost	Venue Sourcing + Hotel Group Booking	168770	Procurement / compliance
+O50525	L103953	A20525	2025-11-07	2026-01-12	Closed Won	Venue Sourcing + Hotel Group Booking	62900	
+O50526	L103976		2025-11-11	2026-02-06	Closed Lost	Full Event Management Suite	39290	Missing feature
+O50527	L103979	A20527	2025-11-26	2026-03-04	Closed Won	Full Event Management Suite	52160	
+O50528	L103985		2025-11-06	2026-04-04	Closed Lost	Venue Sourcing + Hotel Group Booking	38310	Chose competitor
+O50529	L103993		2025-11-09	2025-12-18	Closed Lost	Venue Sourcing	17170	Price / budget
+O50530	L103995		2025-11-26	2026-01-12	Closed Lost	Full Event Management Suite	19240	No decision
+O50531	L104006	A20531	2025-11-11	2025-12-10	Closed Won	Venue Sourcing	4740	
+O50532	L104016		2025-11-12	2026-01-10	Closed Lost	Venue Sourcing	16340	Price / budget
+O50533	L104030		2025-11-20	2026-01-19	Closed Lost	Full Event Management Suite	37710	Chose competitor
+O50534	L104041	A20534	2025-11-19	2026-02-28	Closed Won	Venue Sourcing	53180	
+O50535	L104044	A20535	2025-11-25	2026-01-14	Closed Won	Venue Sourcing + Hotel Group Booking	18820	
+O50536	L104046		2025-11-22	2026-01-24	Closed Lost	Venue Sourcing + Hotel Group Booking	56810	Missing feature
+O50537	L104048		2025-11-27	2025-12-16	Closed Lost	Venue Sourcing + Hotel Group Booking	3190	Price / budget
+O50538	L104050		2025-11-29	2026-01-08	Closed Lost	Venue Sourcing + Hotel Group Booking	13050	Price / budget
+O50539	L104055	A20539	2025-11-09	2026-01-15	Closed Won	Full Event Management Suite	20830	
+O50540	L104059		2025-11-10	2026-03-29	Closed Lost	Venue Sourcing + Hotel Group Booking	71120	No decision
+O50541	L104062		2025-12-03	2026-06-29	Closed Lost	Venue Sourcing + Hotel Group Booking	58360	Procurement / compliance
+O50542	L104067		2025-11-17	2026-01-13	Closed Lost	Venue Sourcing + Hotel Group Booking	21390	Chose competitor
+O50543	L104068		2025-11-14	2026-01-23	Closed Lost	Venue Sourcing	54370	No decision
+O50544	L104076	A20544	2025-12-05	2026-02-24	Closed Won	Full Event Management Suite	195730	
+O50545	L104077		2025-11-15	2026-01-23	Closed Lost	Venue Sourcing	47660	Procurement / compliance
+O50546	L104082		2025-11-20	2026-02-25	Closed Lost	Venue Sourcing + Hotel Group Booking	49470	Procurement / compliance
+O50547	L104084		2025-11-12	2026-01-10	Closed Lost	Venue Sourcing	5920	Price / budget
+O50548	L104093	A20548	2025-11-17	2026-02-22	Closed Won	Venue Sourcing	30280	
+O50549	L104101		2025-11-12	2026-01-15	Closed Lost	Full Event Management Suite	110250	Procurement / compliance
+O50550	L104105		2025-11-27	2025-12-29	Closed Lost	Venue Sourcing	4080	Chose competitor
+O50551	L104106		2025-12-05	2026-03-04	Closed Lost	Venue Sourcing + Hotel Group Booking	19770	Chose competitor
+O50552	L104109		2025-11-29	2026-04-07	Closed Lost	Venue Sourcing + Hotel Group Booking	106110	Missing feature
+O50553	L104116		2025-12-12	2026-01-18	Closed Lost	Full Event Management Suite	89240	Chose competitor
+O50554	L104117		2025-12-06	2026-01-27	Closed Lost	Venue Sourcing	16850	No decision
+O50555	L104122		2025-11-25	2025-12-31	Closed Lost	Venue Sourcing	12200	Missing feature
+O50556	L104125		2025-11-29	2025-12-24	Closed Lost	Venue Sourcing + Hotel Group Booking	7920	Chose competitor
+O50557	L104140	A20557	2025-11-20	2025-12-06	Closed Won	Venue Sourcing	5000	
+O50558	L104147		2025-12-15	2025-12-03	Closed Lost	Venue Sourcing	44230	Chose competitor
+O50559	L104158		2025-11-27	2026-02-12	Closed Lost	Venue Sourcing + Hotel Group Booking	23600	Chose competitor
+O50560	L104186		2025-12-04	2026-02-06	Closed Lost	Venue Sourcing + Hotel Group Booking	49380	Chose competitor
+O50561	L104203	A20561	2025-12-05	2026-02-13	Closed Won	Venue Sourcing	49300	
+O50562	L104219		2025-12-29	2026-04-11	Closed Lost	Full Event Management Suite	23880	Price / budget
+O50563	L104234	A20563	2025-12-20	2026-03-30	Closed Won	Full Event Management Suite	61220	
+O50564	L104264	A20564	2026-01-01	2026-03-24	Closed Won	Venue Sourcing + Hotel Group Booking	80000	
+O50565	L104277		2026-01-06	2026-03-12	Closed Lost	Venue Sourcing + Hotel Group Booking	66130	Missing feature
+O50566	L104279	A20566	2025-12-21	2026-01-22	Closed Won	Venue Sourcing + Hotel Group Booking	22020	
+O50567	L104289		2026-01-09	2026-01-25	Closed Lost	Venue Sourcing	2790	Chose competitor
+O50568	L104300		2026-01-01	2026-03-28	Closed Lost	Full Event Management Suite	35910	Missing feature
+O50569	L104309	A20569	2026-01-05	2026-03-13	Closed Won	Full Event Management Suite	14930	
+O50570	L104311		2025-12-22	2026-03-05	Closed Lost	Venue Sourcing + Hotel Group Booking	22830	Chose competitor
+O50571	L104319		2026-01-13	2026-02-25	Closed Lost	Venue Sourcing + Hotel Group Booking	23410	Price / budget
+O50572	L104336		2026-01-06	2026-02-02	Closed Lost	Full Event Management Suite	15380	Chose competitor
+O50573	L104337		2026-01-23	2026-04-23	Closed Lost	Venue Sourcing + Hotel Group Booking	16900	No decision
+O50574	L104342	A20574	2026-01-08	2026-03-06	Closed Won	Venue Sourcing	7930	
+O50575	L104357		2026-01-07	2026-05-08	Closed Lost	Venue Sourcing + Hotel Group Booking	62030	Chose competitor
+O50576	L104368	A20576	2026-01-20	2026-02-11	Closed Won	Venue Sourcing	6140	
+O50577	L104375		2026-01-23	2026-03-18	Closed Lost	Venue Sourcing	55800	Procurement / compliance
+O50578	L104393		2026-01-30	2026-04-24	Closed Lost	Venue Sourcing	33840	Missing feature
+O50579	L104399		2026-01-30	2026-03-17	Closed Lost	Venue Sourcing + Hotel Group Booking	3490	Chose competitor
+O50580	L104401	A20580	2026-01-31	2026-03-02	Closed Won	Venue Sourcing	3930	
+O50581	L104420		2026-01-23	2026-04-14	Closed Lost	Venue Sourcing + Hotel Group Booking	58790	Missing feature
+O50582	L104423		2026-02-06	2026-04-13	Closed Lost	Venue Sourcing + Hotel Group Booking	13730	Price / budget
+O50583	L104426		2026-02-06	2026-04-23	Closed Lost	Venue Sourcing	17120	Timing / event cancelled
+O50584	L104442	A20584	2026-02-02	2026-06-27	Closed Won	Full Event Management Suite	114100	
+O50585	L104443		2026-02-08	2026-05-24	Closed Lost	Venue Sourcing	78920	Procurement / compliance
+O50586	L104459		2026-02-02	2026-05-08	Closed Lost	Venue Sourcing + Hotel Group Booking	99860	Chose competitor
+O50587	L104464		2026-02-09		Open	Full Event Management Suite	130530	
+O50588	L104469		2026-02-15	2026-05-06	Closed Lost	Venue Sourcing + Hotel Group Booking	22270	Missing feature
+O50589	L104474		2026-02-09	2026-03-08	Closed Lost	Venue Sourcing + Hotel Group Booking	19590	Chose competitor
+O50590	L104479	A20590	2026-02-05	2026-04-12	Closed Won	Venue Sourcing	10240	
+O50591	L104481		2026-01-18		Open	Venue Sourcing + Hotel Group Booking	33600	
+O50592	L104489		2026-02-04		Open	Venue Sourcing + Hotel Group Booking	88550	
+O50593	L104507		2026-02-01	2026-03-14	Closed Lost	Full Event Management Suite	13270	Chose competitor
+O50594	L104521		2026-01-31		Open	Venue Sourcing	31390	
+O50595	L104522	A20595	2026-01-30	2026-03-21	Closed Won	Full Event Management Suite	23370	
+O50596	L104529		2026-02-15	2026-04-24	Closed Lost	Full Event Management Suite	30990	Price / budget
+O50597	L104534		2026-01-27	2026-05-02	Closed Lost	Full Event Management Suite	50190	Price / budget
+O50598	L104538	A20598	2026-02-16	2026-04-04	Closed Won	Venue Sourcing	10040	
+O50599	L104541		2026-01-26	2026-02-14	Closed Lost	Venue Sourcing	4970	Chose competitor
+O50600	L104544		2026-01-26	2026-04-12	Closed Lost	Full Event Management Suite	27720	Chose competitor
+O50601	L104564		2026-02-14	2026-03-30	Closed Lost	Venue Sourcing + Hotel Group Booking	13370	Chose competitor
+O50602	L104565	A20602	2026-02-01	2026-04-03	Closed Won	Full Event Management Suite	80240	
+O50603	L104567		2026-02-06	2026-03-03	Closed Lost	Venue Sourcing + Hotel Group Booking	3960	Price / budget
+O50604	L104574		2026-02-18	2026-04-02	Closed Lost	Venue Sourcing + Hotel Group Booking	31930	Chose competitor
+O50605	L104587	A20605	2026-02-10	2026-06-10	Closed Won	Venue Sourcing + Hotel Group Booking	65670	
+O50606	L104602		2026-02-06	2026-04-23	Closed Lost	Venue Sourcing	49540	Missing feature
+O50607	L104614		2026-02-23	2026-03-13	Closed Lost	Venue Sourcing + Hotel Group Booking	4650	Chose competitor
+O50608	L104615		2026-02-27	2026-04-06	Closed Lost	Venue Sourcing	16720	Chose competitor
+O50609	L104620		2026-02-04	2026-03-30	Closed Lost	Full Event Management Suite	26390	Chose competitor
+O50610	L104621		2026-02-04	2026-02-26	Closed Lost	Venue Sourcing	4830	No decision
+O50611	L104627	A20611	2026-02-19	2026-05-24	Closed Won	Venue Sourcing	31480	
+O50612	L104637		2026-02-26	2026-06-29	Closed Lost	Venue Sourcing	40990	Chose competitor
+O50613	L104648		2026-02-15	2026-05-21	Closed Lost	Full Event Management Suite	109670	Procurement / compliance
+O50614	L104661		2026-02-23	2026-06-03	Closed Lost	Venue Sourcing	39610	Chose competitor
+O50615	L104670		2026-02-13	2026-03-17	Closed Lost	Venue Sourcing	6020	No decision
+O50616	L104680		2026-02-28	2026-03-26	Closed Lost	Venue Sourcing	2730	Price / budget
+O50617	L104687	A20617	2026-02-21	2026-05-05	Closed Won	Venue Sourcing	38870	
+O50618	L104688		2026-02-15	2026-03-05	Closed Lost	Venue Sourcing	4180	Chose competitor
+O50619	L104691	A20619	2026-03-01	2026-03-30	Closed Won	Venue Sourcing + Hotel Group Booking	16290	
+O50620	L104696	A20620	2026-03-13	2026-05-17	Closed Won	Venue Sourcing + Hotel Group Booking	77230	
+O50621	L104705	A20621	2026-02-15	2026-03-29	Closed Won	Venue Sourcing	4060	
+O50622	L104706		2026-03-08	2026-05-09	Closed Lost	Venue Sourcing	18290	Price / budget
+O50623	L104709		2026-02-20	2026-03-21	Closed Lost	Venue Sourcing + Hotel Group Booking	6330	Price / budget
+O50624	L104718		2026-02-14	2026-04-10	Closed Lost	Venue Sourcing + Hotel Group Booking	24790	No decision
+O50625	L104720		2026-02-23	2026-03-27	Closed Lost	Venue Sourcing + Hotel Group Booking	6440	Chose competitor
+O50626	L104725	A20626	2026-02-18	2026-05-03	Closed Won	Venue Sourcing + Hotel Group Booking	15690	
+O50627	L104731		2026-02-24	2026-04-13	Closed Lost	Venue Sourcing	11940	Chose competitor
+O50628	L104732		2026-03-03	2026-04-05	Closed Lost	Venue Sourcing + Hotel Group Booking	3750	Price / budget
+O50629	L104734		2026-02-20	2026-04-18	Closed Lost	Venue Sourcing + Hotel Group Booking	17400	Chose competitor
+O50630	L104736		2026-03-01	2026-06-25	Closed Lost	Venue Sourcing	70680	Procurement / compliance
+O50631	L104740		2026-02-17	2026-03-11	Closed Lost	Venue Sourcing	4440	Price / budget
+O50632	L104751	A20632	2026-03-02	2026-03-27	Closed Won	Venue Sourcing	3970	
+O50633	L104754		2026-02-28	2026-03-28	Closed Lost	Venue Sourcing	3360	Chose competitor
+O50634	L104755	A20634	2026-02-24	2026-04-16	Closed Won	Venue Sourcing	13410	
+O50635	L104757	A20635	2026-02-27	2026-03-31	Closed Won	Venue Sourcing	-48000	
+O50636	L104759		2026-02-18		Open	Full Event Management Suite	57430	
+O50637	L104760		2026-02-25	2026-04-13	Closed Lost	Venue Sourcing + Hotel Group Booking	33830	Price / budget
+O50638	L104805		2026-03-05	2026-04-22	Closed Lost	Venue Sourcing + Hotel Group Booking	17550	Missing feature
+O50639	L104816		2026-03-03	2026-04-16	Closed Lost	Venue Sourcing + Hotel Group Booking	36370	Missing feature
+O50640	L104825		2026-03-13	2026-04-05	Closed Lost	Venue Sourcing + Hotel Group Booking	4510	No decision
+O50641	L104835	A20641	2026-03-13	2026-05-01	Closed Won	Venue Sourcing	3020	
+O50642	L104857		2026-03-20	2026-06-19	Closed Lost	Venue Sourcing + Hotel Group Booking	69720	Missing feature
+O50643	L104861		2026-03-12	2026-05-03	Closed Lost	Full Event Management Suite	18930	Price / budget
+O50644	L104867		2026-03-06	2026-03-18	Closed Lost	Venue Sourcing	4780	Chose competitor
+O50645	L104876	A20645	2026-03-01	2026-04-05	Closed Won	Venue Sourcing	34640	
+O50646	L104877		2026-03-15		Open	Venue Sourcing + Hotel Group Booking	89100	
+O50647	L104878		2026-03-06	2026-04-12	Closed Lost	Venue Sourcing + Hotel Group Booking	3280	Price / budget
+O50648	L104879	A20648	2026-03-22	2026-04-28	Closed Won	Venue Sourcing	4400	
+O50649	L104896		2026-03-26		Open	Venue Sourcing	8460	
+O50650	L104905		2026-03-09		Open	Venue Sourcing	55900	
+O50651	L104906		2026-03-17	2026-04-23	Closed Lost	Venue Sourcing + Hotel Group Booking	5460	Price / budget
+O50652	L104912	A20652	2026-03-06	2026-06-06	Closed Won	Venue Sourcing	38250	
+O50653	L104924		2026-03-14		Open	Full Event Management Suite	60140	
+O50654	L104936		2026-03-04	2026-03-26	Closed Lost	Venue Sourcing	3490	Chose competitor
+O50655	L104941		2026-03-05		Open	Full Event Management Suite	39460	
+O50656	L104950		2026-03-13	2026-04-15	Closed Lost	Venue Sourcing	4400	Chose competitor
+O50657	L104960		2026-03-29	2026-04-29	Closed Lost	Venue Sourcing	4050	Chose competitor
+O50658	L104968		2026-03-30	2026-05-06	Closed Lost	Venue Sourcing	4160	Price / budget
+O50659	L104976		2026-03-13	2026-04-25	Closed Lost	Full Event Management Suite	25000	Price / budget
+O50660	L104978		2026-04-11		Open	Full Event Management Suite	94390	
+O50661	L104995		2026-03-25	2026-06-10	Closed Lost	Venue Sourcing + Hotel Group Booking	66220	Chose competitor
+O50662	L104997		2026-04-07	2026-05-07	Closed Lost	Venue Sourcing	2980	Price / budget
+O50663	L105005		2026-03-21	2026-06-15	Closed Lost	Venue Sourcing + Hotel Group Booking	87120	Chose competitor
+O50664	L105010		2026-03-13	2026-05-17	Closed Lost	Full Event Management Suite	175440	Procurement / compliance
+O50665	L105018		2026-03-19	2026-06-26	Closed Lost	Venue Sourcing + Hotel Group Booking	82290	Chose competitor
+O50666	L105027	A20666	2026-03-22	2026-04-18	Closed Won	Venue Sourcing + Hotel Group Booking	9250	
+O50667	L105034		2026-03-14	2026-05-22	Closed Lost	Venue Sourcing	12860	Price / budget
+O50668	L105046		2026-04-04	2026-06-04	Closed Lost	Venue Sourcing	16070	Price / budget
+O50669	L105047		2026-04-04		Open	Full Event Management Suite	23050	
+O50670	L105060		2026-04-02	2026-05-23	Closed Lost	Venue Sourcing + Hotel Group Booking	12190	Chose competitor
+O50671	L105063	A20671	2026-04-08	2026-06-05	Closed Won	Venue Sourcing	21910	
+O50672	L105081		2026-04-12		Open	Full Event Management Suite	71430	
+O50673	L105084		2026-04-10		Open	Full Event Management Suite	24040	
+O50674	L105087		2026-04-08		Open	Venue Sourcing	30910	
+O50675	L105093		2026-04-04		Open	Venue Sourcing	46530	
+O50676	L105097		2026-04-16	2026-06-13	Closed Lost	Venue Sourcing	66090	Procurement / compliance
+O50677	L105102		2026-04-05		Open	Full Event Management Suite	133910	
+O50678	L105117		2026-03-28	2026-04-24	Closed Lost	Venue Sourcing	2140	Price / budget
+O50679	L105134		2026-03-25	2026-04-10	Closed Lost	Venue Sourcing + Hotel Group Booking	5220	Price / budget
+O50680	L105139		2026-04-15		Open	Full Event Management Suite	66680	
+O50681	L105164	A20681	2026-04-04	2026-05-10	Closed Won	Venue Sourcing	4410	
+O50682	L105171		2026-04-21	2026-06-02	Closed Lost	Venue Sourcing + Hotel Group Booking	15340	Chose competitor
+O50683	L105174		2026-04-08	2026-04-30	Closed Lost	Venue Sourcing	5110	No decision
+O50684	L105177	A20684	2026-04-15	2026-06-08	Closed Won	Full Event Management Suite	21540	
+O50685	L105181		2026-04-06	2026-05-20	Closed Lost	Venue Sourcing	12990	No decision
+O50686	L105187		2026-04-11		Open	Venue Sourcing	37810	
+O50687	L105191		2026-03-26	2026-06-28	Closed Lost	Venue Sourcing + Hotel Group Booking	48990	Price / budget
+O50688	L105195		2026-04-19	2026-05-31	Closed Lost	Venue Sourcing	9170	Price / budget
+O50689	L105204		2026-04-12	2026-05-03	Closed Lost	Venue Sourcing	7010	Price / budget
+O50690	L105206	A20690	2026-04-12	2026-04-24	Closed Won	Venue Sourcing	4070	
+O50691	L105231		2026-04-12		Open	Venue Sourcing + Hotel Group Booking	58640	
+O50692	L105234		2026-04-11		Open	Full Event Management Suite	25230	
+O50693	L105236		2026-04-14	2026-04-02	Closed Lost	Venue Sourcing + Hotel Group Booking	4280	No decision
+O50694	L105240		2026-04-15	2026-06-02	Closed Lost	Venue Sourcing	16790	Missing feature
+O50695	L105243	A20695	2026-04-17	2026-05-31	Closed Won	Venue Sourcing + Hotel Group Booking	6160	
+O50696	L105249		2026-04-25	2026-06-27	Closed Lost	Full Event Management Suite	66500	Chose competitor
+O50697	L105250		2026-04-23	2026-05-11	Closed Lost	Venue Sourcing	3390	Price / budget
+O50698	L105270		2026-04-12	2026-06-29	Closed Lost	Full Event Management Suite	60430	Chose competitor
+O50699	L105281		2026-04-20	2026-06-08	Closed Lost	Full Event Management Suite	24710	Timing / event cancelled
+O50700	L105284		2026-04-14		Open	Full Event Management Suite	108390	
+O50701	L105285		2026-04-19	2026-06-07	Closed Lost	Venue Sourcing	5180	Price / budget
+O50702	L105310	A20702	2026-04-30	2026-06-19	Closed Won	Full Event Management Suite	27930	
+O50703	L105314		2026-04-11		Open	Venue Sourcing	87480	
+O50704	L105316		2026-04-22		Open	Venue Sourcing + Hotel Group Booking	66870	
+O50705	L105318		2026-04-23	2026-06-06	Closed Lost	Full Event Management Suite	22430	No decision
+O50706	L105323		2026-04-29	2026-06-25	Closed Lost	Venue Sourcing + Hotel Group Booking	23060	No decision
+O50707	L105328		2026-05-04	2026-06-30	Closed Lost	Venue Sourcing + Hotel Group Booking	14300	No decision
+O50708	L105343		2026-05-02	2026-06-03	Closed Lost	Venue Sourcing + Hotel Group Booking	4650	Timing / event cancelled
+O50709	L105360		2026-04-18		Open	Venue Sourcing + Hotel Group Booking	65360	
+O50710	L105362		2026-05-17		Open	Venue Sourcing	22790	
+O50711	L105365		2026-05-21	2026-06-21	Closed Lost	Venue Sourcing	15550	Price / budget
+O50712	L105372		2026-04-27		Open	Venue Sourcing + Hotel Group Booking	48640	
+O50713	L105373		2026-05-08		Open	Full Event Management Suite	72640	
+O50714	L105383		2026-04-28	2026-05-29	Closed Lost	Venue Sourcing + Hotel Group Booking	5710	No decision
+O50715	L105385		2026-04-30	2026-06-16	Closed Lost	Venue Sourcing + Hotel Group Booking	19660	Chose competitor
+O50716	L105413		2026-05-03	2026-06-04	Closed Lost	Venue Sourcing	6510	Price / budget
+O50717	L105416		2026-05-13		Open	Venue Sourcing	13750	
+O50718	L105430		2026-05-29		Open	Venue Sourcing + Hotel Group Booking	6450	
+O50719	L105441		2026-05-23	2026-06-19	Closed Lost	Venue Sourcing	15670	Chose competitor
+O50720	L105448		2026-05-16	2026-06-13	Closed Lost	Venue Sourcing	2940	No decision
+O50721	L105473	A20721	2026-05-22	2026-06-06	Closed Won	Venue Sourcing	7110	
+O50722	L105486		2026-05-08		Open	Venue Sourcing	41210	
+O50723	L105487		2026-05-24	2026-06-07	Closed Lost	Venue Sourcing + Hotel Group Booking	7930	Chose competitor
+O50724	L105493		2026-05-22	2026-06-11	Closed Lost	Venue Sourcing + Hotel Group Booking	6240	Price / budget
+O50725	L105498		2026-05-28		Open	Venue Sourcing	46670	
+O50726	L105505		2026-06-11		Open	Venue Sourcing + Hotel Group Booking	46470	
+O50727	L105530		2026-05-24	2026-06-20	Closed Lost	Venue Sourcing + Hotel Group Booking	7390	No decision
+O50728	L105531		2026-06-01		Open	Venue Sourcing + Hotel Group Booking	19830	
+O50729	L105532		2026-05-23		Open	Venue Sourcing + Hotel Group Booking	21710	
+O50730	L105533	A20730	2026-05-20	2026-06-17	Closed Won	Venue Sourcing + Hotel Group Booking	6950	
+O50731	L105537		2026-06-16		Open	Venue Sourcing + Hotel Group Booking	12030	
+O50732	L105538	A20732	2026-05-19	2026-06-18	Closed Won	Venue Sourcing + Hotel Group Booking	5310	
+O50733	L105539		2026-05-13		Open	Full Event Management Suite	23530	
+O50734	L105542		2026-06-03		Open	Venue Sourcing	12150	
+O50735	L105550		2026-05-22		Open	Venue Sourcing + Hotel Group Booking	12350	
+O50736	L105572		2026-06-17		Open	Venue Sourcing + Hotel Group Booking	13980	
+O50737	L105590		2026-06-15		Open	Venue Sourcing + Hotel Group Booking	85150	
+O50738	L105593		2026-06-05		Open	Venue Sourcing + Hotel Group Booking	56690	
+O50739	L105594		2026-06-03		Open	Full Event Management Suite	16910	
+O50740	L105602		2026-06-09		Open	Full Event Management Suite	21320	
+O50741	L105606		2026-06-13		Open	Venue Sourcing	10490	
+O50742	L105613		2026-06-05		Open	Full Event Management Suite	78110	
+O50743	L105646		2026-06-02		Open	Full Event Management Suite	21730	
+O50744	L105651		2026-06-02		Open	Venue Sourcing + Hotel Group Booking	91570	
+O50745	L105654		2026-06-15		Open	Venue Sourcing + Hotel Group Booking	34730	
+O50746	L105659		2026-06-10		Open	Venue Sourcing	112610	
+O50747	L105664		2026-06-26		Open	Full Event Management Suite	93730	
+O50748	L105674		2026-06-15		Open	Venue Sourcing	52630	
+O50749	L105676		2026-06-22		Open	Full Event Management Suite	36910	
+O50750	L105686		2026-06-29		Open	Venue Sourcing	4930	
+O50751	L105687		2026-06-08		Open	Venue Sourcing	13260	
+O50752	L105695		2026-06-05		Open	Full Event Management Suite	17490	
+O50753	L105706		2026-06-07		Open	Venue Sourcing	19110	
+O50756	L105718		2026-06-28		Open	Venue Sourcing	10140	
+O50757	L105721		2026-06-10		Open	Venue Sourcing + Hotel Group Booking	20680	
+O50759	L105741		2026-06-18		Open	Venue Sourcing	98380	
+O50760	L105743		2026-06-21		Open	Venue Sourcing	52420	
+O50762	L105748		2026-06-29		Open	Full Event Management Suite	103440	
+O50763	L105749		2026-06-24		Open	Venue Sourcing	6600	
+O50764	L105758		2026-06-30		Open	Venue Sourcing + Hotel Group Booking	13770	
+O50765	L105776		2026-06-24		Open	Venue Sourcing + Hotel Group Booking	79840	
+O50767	L105799		2026-06-26		Open	Venue Sourcing + Hotel Group Booking	17630	
+O50772	L105848		2026-06-29		Open	Venue Sourcing + Hotel Group Booking	55100	
+O50773	L105869		2026-06-28		Open	Venue Sourcing + Hotel Group Booking	12080	

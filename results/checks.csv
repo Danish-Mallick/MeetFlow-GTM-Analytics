@@ -1,0 +1,51 @@
+test,actual,expected
+2024 annual value,2367060,2367060
+2024 wins in 180 days,75,75
+2025 annual value,3104870,3104870
+2025 estimated spend total,1356000,1356000
+2025 wins in 180 days,94,94
+90-day eligible accounts,179,179
+Accounts without a won deal,0,0
+Activated accounts,131,131
+Activity after observation date,0,0
+Adjustment to won ACV in euros,192800,192800
+Bookings kept after churn,5,5
+Bookings out of date order,0,0
+Bookings without accounts,0,0
+Cancelled bookings with commission,0,0
+Confirmed commission discrepancies after provisional scaling,0,0
+Confirmed events dated through cutoff,1662,1662
+Conflicting won and account values after adjustment,0,0
+Dates out of order after repairs,0,0
+Events during active contracts,1633,1633
+Fair months with multiple campaigns,0,0
+Fair spend mismatch,0,0
+Finance wins by source,13,13
+First anniversaries observed,103,103
+First renewals,87,87
+Flagged booking unit errors,8,8
+Forecast rows,56,56
+Forecasts with missing channels or spend,0,0
+Invalid channel forecasts,0,0
+Leads in missing spend month,27,27
+Loss reasons counted once,494,494
+Market groups,32,32
+Marketing-qualified leads,3297,3297
+Mature cohort stage order violations,0,0
+Missed activation with zero first-month bookings,41,41
+Missing spend rows in lead months,1,1
+Months in event calendar,30,30
+Open opportunities,68,68
+Opportunities,765,765
+Opportunities without leads,0,0
+Planned spend in euros,1500000,1500000
+Raw lead rows,6044,6044
+Recovered industry labels,5,5
+Sales-qualified leads,1270,1270
+Unexpected take rates,0,0
+Unique leads,5934,5934
+"Unmatched channel, size or industry on wins",0,0
+Unresolved duplicates in spend,0,0
+Wins by channel and size,169,169
+Won customers,203,203
+Won deals without matching accounts,0,0

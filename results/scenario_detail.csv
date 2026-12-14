@@ -1,0 +1,57 @@
+scenario,channel,allocation_eur,expected_wins,expected_acv_eur
+18 referral wins,Trade Fair,600000,27,1170613.26
+18 referral wins,Outbound SDR,275000,8,394418.82
+18 referral wins,Organic / SEO,200000,10,247458.33
+18 referral wins,Webinar,150000,11,268125
+18 referral wins,LinkedIn Ads,140000,6,169903.33
+18 referral wins,Paid Search,75000,2,30328.7
+18 referral wins,Hotel Partner Referral,60000,18,540630
+2024 baseline,Trade Fair,600000,21,855972.35
+2024 baseline,Outbound SDR,275000,6,305810
+2024 baseline,Organic / SEO,200000,5,114866.67
+2024 baseline,Webinar,150000,9,162756
+2024 baseline,LinkedIn Ads,140000,5,154400
+2024 baseline,Paid Search,75000,2,41520
+2024 baseline,Hotel Partner Referral,60000,38,1117287.69
+2025 baseline,Trade Fair,600000,32,1441698.46
+2025 baseline,Outbound SDR,275000,11,532330
+2025 baseline,Organic / SEO,200000,15,380050
+2025 baseline,Webinar,150000,12,346422.86
+2025 baseline,LinkedIn Ads,140000,6,160118.18
+2025 baseline,Paid Search,75000,2,20070
+2025 baseline,Hotel Partner Referral,60000,26,804671.11
+2025 mix,Trade Fair,441372,22,953833.02
+2025 mix,Paid Search,337389,11,166807.83
+2025 mix,Outbound SDR,278761,8,394418.82
+2025 mix,LinkedIn Ads,253650,10,283172.22
+2025 mix,Organic / SEO,93474,6,148475
+2025 mix,Webinar,61726,6,146250
+2025 mix,Hotel Partner Referral,33628,23,690805
+2025 mix with cap,Trade Fair,441372,22,953833.02
+2025 mix with cap,Paid Search,337389,11,166807.83
+2025 mix with cap,Outbound SDR,278761,8,394418.82
+2025 mix with cap,LinkedIn Ads,253650,10,283172.22
+2025 mix with cap,Organic / SEO,93474,6,148475
+2025 mix with cap,Webinar,61726,6,146250
+2025 mix with cap,Hotel Partner Referral,33628,18,540630
+25% efficiency,Trade Fair,600000,24,1040545.12
+25% efficiency,Outbound SDR,275000,8,394418.82
+25% efficiency,Organic / SEO,200000,8,197966.67
+25% efficiency,Webinar,150000,8,195000
+25% efficiency,LinkedIn Ads,140000,6,169903.33
+25% efficiency,Paid Search,75000,2,30328.7
+25% efficiency,Hotel Partner Referral,60000,27,810945
+75% efficiency,Trade Fair,600000,30,1300681.4
+75% efficiency,Outbound SDR,275000,9,443721.18
+75% efficiency,Organic / SEO,200000,12,296950
+75% efficiency,Webinar,150000,13,316875
+75% efficiency,LinkedIn Ads,140000,6,169903.33
+75% efficiency,Paid Search,75000,2,30328.7
+75% efficiency,Hotel Partner Referral,60000,37,1111295
+Central,Trade Fair,600000,27,1170613.26
+Central,Outbound SDR,275000,8,394418.82
+Central,Organic / SEO,200000,10,247458.33
+Central,Webinar,150000,11,268125
+Central,LinkedIn Ads,140000,6,169903.33
+Central,Paid Search,75000,2,30328.7
+Central,Hotel Partner Referral,60000,32,961120

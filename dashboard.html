@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MeetFlow | Commercial performance</title>
+  <style>
+    :root {
+      --ink: #12323a;
+      --muted: #506770;
+      --teal: #00786b;
+      --line: #d7e1df;
+      --paper: #fff;
+      --soft: #edf4f2;
+    }
+    * { box-sizing: border-box }
+    html { scroll-padding-top: 20px }
+    body { margin: 0; background: #f4f6f5; color: var(--ink); font: 16px/1.5 system-ui, sans-serif }
+    nav, main { width: min(1120px, 94%); margin: auto }
+    header { background: var(--ink); color: white }
+    nav, .links, .heading, .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px }
+    nav, .heading, .row { justify-content: space-between }
+    nav { padding: 18px 0 }
+    nav strong { font-size: 22px; letter-spacing: -.8px }
+    nav a { color: #ebfffa; text-decoration: none; font-size: 14px; padding: 6px }
+    nav a:hover { text-decoration: underline }
+    main { padding: 34px 0 42px }
+    h1, h2, p { margin: 0 }
+    h1 { font-size: clamp(29px, 4vw, 40px); letter-spacing: -.045em; line-height: 1.15 }
+    h2 { font-size: clamp(21px, 3vw, 26px); line-height: 1.2; letter-spacing: -.035em }
+    p { color: var(--muted); font-size: 15px; margin-top: 8px; max-width: 90ch }
+    section { margin-top: 24px; padding: clamp(14px, 3vw, 28px); background: white; border: 1px solid var(--line); border-radius: 14px }
+    label { color: var(--muted); font-size: 14px; font-weight: 600 }
+    select { color: var(--ink); font: inherit; margin-left: 6px; border: 1px solid #9db5b2; border-radius: 7px; background: white; padding: 8px 10px; max-width: 100% }
+    a:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 3px solid #ce8b14; outline-offset: 3px }
+    .numbers { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(158px,100%),1fr)); gap: 10px; margin: 20px 0 }
+    .number { background: var(--soft); padding: 13px 15px; border-radius: 9px; color: var(--muted); font-size: 14px }
+    .number strong { color: var(--ink); display: block; font-size: clamp(22px, 3vw, 29px); letter-spacing: -.035em; font-variant-numeric: tabular-nums }
+    .number:first-child { background: var(--teal); color: white }
+    .number:first-child strong { color: white }
+    .scroll { overflow-x: auto }
+    table { text-align: right; border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap }
+    th, td { padding: 10px 9px; border-bottom: 1px solid #e3ebe9 }
+    th:first-child { text-align: left; padding-left: 0 }
+    tbody th { font-weight: 550 }
+    tr:last-child > td, tr:last-child > th { border-bottom: 0 }
+    thead th { font-size: 13px; border-bottom: 1px solid var(--line); font-weight: 600; color: var(--muted) }
+    tbody tr:hover { background: #f3f8f6 }
+    .measure { min-width: 165px; width: 24% }
+    .track { display: inline-block; vertical-align: middle; width: calc(100% - 77px); height: 11px; background: #e6eeed; margin-right: 10px; border-radius: 3px; overflow: hidden }
+    .track span { display: block; height: 100%; background: var(--teal); border-radius: 3px }
+    .amount { display: inline-block; min-width: 64px }
+    #timing .scroll { margin-top: 22px }
+    .months { display: grid; grid-template-columns: 58px repeat(12,1fr); gap: 4px; min-width: 708px; text-align: center; font-variant-numeric: tabular-nums; font-size: 14px }
+    .months span, .months b { padding: 10px 0; border-radius: 5px }
+    .months b { color: var(--muted); font-weight: 600 }
+    .months span { background: #edf5f3 }
+    .months .medium { background: #b7dfd7 }
+    .months .high { background: #07776d; color: white }
+    .months .empty { color: var(--muted); background: #f5f6f7 }
+    .note { margin-top: 16px; font-size: 14px }
+    .note strong { color: var(--ink) }
+    #planNote { min-height: 2em }
+    @media (max-width: 680px) {
+      main { padding-top: 24px }
+      .links { gap: 5px }
+      nav a { padding: 4px 5px 4px 0; font-size: 13px }
+      select { margin: 4px 0 0; display: block }
+      .numbers { grid-template-columns: repeat(2, minmax(0,1fr)) }
+      .number { padding: 12px 9px; font-size: 13px }
+      .number strong { font-size: clamp(17px, 5vw, 23px) }
+      table { font-size: 14px }
+      .heading label { width: 100% }
+    }
+    @media print {
+      body { background: white }
+      nav, select { display: none }
+      section { break-inside: avoid; border: 0; padding: 0 }
+      .scroll { overflow: visible }
+      * { print-color-adjust: exact }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Report sections">
+      <strong>MeetFlow</strong>
+      <div class="links">
+        <a href="#acquisition">Acquisition</a><a href="#budget">Budget</a>
+        <a href="#timing">Seasonality</a><a href="#retention">Renewal</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <h1>Commercial performance</h1>
+    <p>Germany · Synthetic data through 30 June 2026 · 2027 planning scenarios</p>
+    <noscript>Enable JavaScript to view this dashboard. The results folder also contains every table as a CSV.</noscript>
+    <section id="acquisition">
+      <div class="heading">
+        <h2>Which channels bring in customers?</h2>
+        <label>Lead year <select id="year"><option>2024</option><option selected>2025</option></select></label>
+      </div>
+      <p>Every lead gets 180 days to become a customer. Value means the first year of the subscription.</p>
+      <div id="acquisitionStats" class="numbers" aria-live="polite"></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Channel results">
+        <table>
+          <thead><tr><th>Channel</th><th>Leads</th><th>Wins</th><th class="measure">Lead conversion</th><th>Spend</th><th>Cost per win</th><th>Value per €1</th></tr></thead>
+          <tbody id="channels"></tbody>
+        </table>
+      </div>
+      <p class="note">Spend includes marketing and outbound sales development. The 2025 total includes an estimated €19,000 for LinkedIn in August.</p>
+    </section>
+    <section id="budget">
+      <div class="heading">
+        <h2>How far could €1.5 million go?</h2>
+        <label>Scenario
+          <select id="scenario">
+            <option value="Central">Proposed plan</option>
+            <option value="2025 mix">Keep 2025 spending shares</option>
+            <option value="18 referral wins">Proposed plan, 18 referral wins</option>
+            <option value="2025 mix with cap">2025 shares, 18 referral wins</option>
+            <option value="2024 baseline">Use 2024 performance</option>
+            <option value="2025 baseline">Use 2025 performance</option>
+            <option value="25% efficiency">Extra spending at 25%</option>
+            <option value="75% efficiency">Extra spending at 75%</option>
+          </select>
+        </label>
+      </div>
+      <p id="planNote"></p>
+      <div id="planStats" class="numbers" aria-live="polite"></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Channel forecasts">
+        <table>
+          <thead><tr><th>Channel</th><th class="measure">Budget</th><th>Expected customers</th><th>Annual subscription value</th></tr></thead>
+          <tbody id="plan"></tbody>
+        </table>
+      </div>
+      <p class="note">Each channel rounds down to whole customers. The model excludes booking commissions, renewals and service costs.</p>
+    </section>
+    <section id="timing">
+      <h2>When do customers hold events?</h2>
+      <p>Confirmed events per 100 active customers, weighted by the days each subscription was active.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Monthly event rates">
+        <div class="months" id="calendar"></div>
+      </div>
+      <p class="note">Darker cells show higher activity. A dash means there were no active customers or the month falls after the cutoff. The first active month was March 2024.</p>
+    </section>
+    <section id="retention">
+      <h2>Do early bookers stay longer?</h2>
+      <p>Activation means two confirmed bookings in the first 90 days. Each measure uses only customers with enough history.</p>
+      <div class="numbers" id="usage"></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Renewal by booking frequency">
+        <table>
+          <thead><tr><th>Bookings in first 90 days</th><th>Eligible customers</th><th>Renewed</th><th class="measure">Renewal rate</th></tr></thead>
+          <tbody id="renewals"></tbody>
+        </table>
+      </div>
+      <p class="note"><strong>Suggested test</strong> · Offer planning help to a random half of customers with no booking by day 30. Compare activation and renewal with the other half. The observed relationship alone cannot establish cause.</p>
+    </section>
+  </main>
+  <script id="data" type="application/json">{"acquisition":[{"lead_year":"2024","channel":"All channels","leads":2004,"mqls":1119,"sqls":435,"opportunities":260,"wins":75,"acv_eur":2367060,"spend_eur":1287100,"conversion_pct":3.74,"cost_per_win_eur":17161.33,"value_per_euro":1.84,"mean_acv_eur":31560.8},{"lead_year":"2024","channel":"Hotel Partner Referral","leads":135,"mqls":123,"sqls":77,"opportunities":60,"wins":26,"acv_eur":764460,"spend_eur":30800,"conversion_pct":19.26,"cost_per_win_eur":1184.62,"value_per_euro":24.82,"mean_acv_eur":29402.31},{"lead_year":"2024","channel":"LinkedIn Ads","leads":236,"mqls":118,"sqls":45,"opportunities":23,"wins":7,"acv_eur":216160,"spend_eur":168800,"conversion_pct":2.97,"cost_per_win_eur":24114.29,"value_per_euro":1.28,"mean_acv_eur":30880},{"lead_year":"2024","channel":"Organic / SEO","leads":266,"mqls":137,"sqls":51,"opportunities":27,"wins":3,"acv_eur":68920,"spend_eur":82500,"conversion_pct":1.13,"cost_per_win_eur":27500,"value_per_euro":0.84,"mean_acv_eur":22973.33},{"lead_year":"2024","channel":"Outbound SDR","leads":204,"mqls":123,"sqls":45,"opportunities":16,"wins":6,"acv_eur":305810,"spend_eur":252000,"conversion_pct":2.94,"cost_per_win_eur":42000,"value_per_euro":1.21,"mean_acv_eur":50968.33},{"lead_year":"2024","channel":"Paid Search","leads":614,"mqls":273,"sqls":86,"opportunities":52,"wins":11,"acv_eur":228360,"spend_eur":318300,"conversion_pct":1.79,"cost_per_win_eur":28936.36,"value_per_euro":0.72,"mean_acv_eur":20760},{"lead_year":"2024","channel":"Trade Fair","leads":278,"mqls":187,"sqls":82,"opportunities":56,"wins":17,"acv_eur":692930,"spend_eur":380000,"conversion_pct":6.12,"cost_per_win_eur":22352.94,"value_per_euro":1.82,"mean_acv_eur":40760.59},{"lead_year":"2024","channel":"Webinar","leads":271,"mqls":158,"sqls":49,"opportunities":26,"wins":5,"acv_eur":90420,"spend_eur":54700,"conversion_pct":1.85,"cost_per_win_eur":10940,"value_per_euro":1.65,"mean_acv_eur":18084},{"lead_year":"2025","channel":"All channels","leads":2376,"mqls":1333,"sqls":523,"opportunities":318,"wins":94,"acv_eur":3104870,"spend_eur":1356000,"conversion_pct":3.96,"cost_per_win_eur":14425.53,"value_per_euro":2.29,"mean_acv_eur":33030.53},{"lead_year":"2025","channel":"Hotel Partner Referral","leads":114,"mqls":99,"sqls":68,"opportunities":55,"wins":18,"acv_eur":557080,"spend_eur":30400,"conversion_pct":15.79,"cost_per_win_eur":1688.89,"value_per_euro":18.32,"mean_acv_eur":30948.89},{"lead_year":"2025","channel":"LinkedIn Ads","leads":388,"mqls":206,"sqls":75,"opportunities":39,"wins":11,"acv_eur":293550,"spend_eur":229300,"conversion_pct":2.84,"cost_per_win_eur":20845.45,"value_per_euro":1.28,"mean_acv_eur":26686.36},{"lead_year":"2025","channel":"Organic / SEO","leads":301,"mqls":157,"sqls":70,"opportunities":42,"wins":9,"acv_eur":228030,"spend_eur":84500,"conversion_pct":2.99,"cost_per_win_eur":9388.89,"value_per_euro":2.7,"mean_acv_eur":25336.67},{"lead_year":"2025","channel":"Outbound SDR","leads":222,"mqls":136,"sqls":41,"opportunities":26,"wins":11,"acv_eur":532330,"spend_eur":252000,"conversion_pct":4.95,"cost_per_win_eur":22909.09,"value_per_euro":2.11,"mean_acv_eur":48393.64},{"lead_year":"2025","channel":"Paid Search","leads":742,"mqls":346,"sqls":114,"opportunities":52,"wins":12,"acv_eur":120420,"spend_eur":305000,"conversion_pct":1.62,"cost_per_win_eur":25416.67,"value_per_euro":0.39,"mean_acv_eur":10035},{"lead_year":"2025","channel":"Trade Fair","leads":319,"mqls":217,"sqls":101,"opportunities":76,"wins":26,"acv_eur":1171380,"spend_eur":399000,"conversion_pct":8.15,"cost_per_win_eur":15346.15,"value_per_euro":2.94,"mean_acv_eur":45053.08},{"lead_year":"2025","channel":"Webinar","leads":290,"mqls":172,"sqls":54,"opportunities":28,"wins":7,"acv_eur":202080,"spend_eur":55800,"conversion_pct":2.41,"cost_per_win_eur":7971.43,"value_per_euro":3.62,"mean_acv_eur":28868.57}],"scenarios":[{"scenario":"2025 mix with cap","mix":"2025 shares","total_budget_eur":1500000,"extra_efficiency":0.5,"max_referral_wins":18,"expected_wins":81,"expected_acv_eur":2633586.9},{"scenario":"18 referral wins","mix":"Proposed","total_budget_eur":1500000,"extra_efficiency":0.5,"max_referral_wins":18,"expected_wins":82,"expected_acv_eur":2821477.44},{"scenario":"25% efficiency","mix":"Proposed","total_budget_eur":1500000,"extra_efficiency":0.25,"max_referral_wins":null,"expected_wins":83,"expected_acv_eur":2839107.64},{"scenario":"2024 baseline","mix":"Proposed","total_budget_eur":1500000,"extra_efficiency":0.5,"max_referral_wins":null,"expected_wins":86,"expected_acv_eur":2752612.71},{"scenario":"2025 mix","mix":"2025 shares","total_budget_eur":1500000,"extra_efficiency":0.5,"max_referral_wins":null,"expected_wins":86,"expected_acv_eur":2783761.9},{"scenario":"Central","mix":"Proposed","total_budget_eur":1500000,"extra_efficiency":0.5,"max_referral_wins":null,"expected_wins":96,"expected_acv_eur":3241967.44},{"scenario":"2025 baseline","mix":"Proposed","total_budget_eur":1500000,"extra_efficiency":0.5,"max_referral_wins":null,"expected_wins":104,"expected_acv_eur":3685360.61},{"scenario":"75% efficiency","mix":"Proposed","total_budget_eur":1500000,"extra_efficiency":0.75,"max_referral_wins":null,"expected_wins":109,"expected_acv_eur":3669754.6}],"scenario_detail":[{"scenario":"18 referral wins","channel":"Trade Fair","allocation_eur":600000,"expected_wins":27,"expected_acv_eur":1170613.26},{"scenario":"18 referral wins","channel":"Outbound SDR","allocation_eur":275000,"expected_wins":8,"expected_acv_eur":394418.82},{"scenario":"18 referral wins","channel":"Organic / SEO","allocation_eur":200000,"expected_wins":10,"expected_acv_eur":247458.33},{"scenario":"18 referral wins","channel":"Webinar","allocation_eur":150000,"expected_wins":11,"expected_acv_eur":268125},{"scenario":"18 referral wins","channel":"LinkedIn Ads","allocation_eur":140000,"expected_wins":6,"expected_acv_eur":169903.33},{"scenario":"18 referral wins","channel":"Paid Search","allocation_eur":75000,"expected_wins":2,"expected_acv_eur":30328.7},{"scenario":"18 referral wins","channel":"Hotel Partner Referral","allocation_eur":60000,"expected_wins":18,"expected_acv_eur":540630},{"scenario":"2024 baseline","channel":"Trade Fair","allocation_eur":600000,"expected_wins":21,"expected_acv_eur":855972.35},{"scenario":"2024 baseline","channel":"Outbound SDR","allocation_eur":275000,"expected_wins":6,"expected_acv_eur":305810},{"scenario":"2024 baseline","channel":"Organic / SEO","allocation_eur":200000,"expected_wins":5,"expected_acv_eur":114866.67},{"scenario":"2024 baseline","channel":"Webinar","allocation_eur":150000,"expected_wins":9,"expected_acv_eur":162756},{"scenario":"2024 baseline","channel":"LinkedIn Ads","allocation_eur":140000,"expected_wins":5,"expected_acv_eur":154400},{"scenario":"2024 baseline","channel":"Paid Search","allocation_eur":75000,"expected_wins":2,"expected_acv_eur":41520},{"scenario":"2024 baseline","channel":"Hotel Partner Referral","allocation_eur":60000,"expected_wins":38,"expected_acv_eur":1117287.69},{"scenario":"2025 baseline","channel":"Trade Fair","allocation_eur":600000,"expected_wins":32,"expected_acv_eur":1441698.46},{"scenario":"2025 baseline","channel":"Outbound SDR","allocation_eur":275000,"expected_wins":11,"expected_acv_eur":532330},{"scenario":"2025 baseline","channel":"Organic / SEO","allocation_eur":200000,"expected_wins":15,"expected_acv_eur":380050},{"scenario":"2025 baseline","channel":"Webinar","allocation_eur":150000,"expected_wins":12,"expected_acv_eur":346422.86},{"scenario":"2025 baseline","channel":"LinkedIn Ads","allocation_eur":140000,"expected_wins":6,"expected_acv_eur":160118.18},{"scenario":"2025 baseline","channel":"Paid Search","allocation_eur":75000,"expected_wins":2,"expected_acv_eur":20070},{"scenario":"2025 baseline","channel":"Hotel Partner Referral","allocation_eur":60000,"expected_wins":26,"expected_acv_eur":804671.11},{"scenario":"2025 mix","channel":"Trade Fair","allocation_eur":441372,"expected_wins":22,"expected_acv_eur":953833.02},{"scenario":"2025 mix","channel":"Paid Search","allocation_eur":337389,"expected_wins":11,"expected_acv_eur":166807.83},{"scenario":"2025 mix","channel":"Outbound SDR","allocation_eur":278761,"expected_wins":8,"expected_acv_eur":394418.82},{"scenario":"2025 mix","channel":"LinkedIn Ads","allocation_eur":253650,"expected_wins":10,"expected_acv_eur":283172.22},{"scenario":"2025 mix","channel":"Organic / SEO","allocation_eur":93474,"expected_wins":6,"expected_acv_eur":148475},{"scenario":"2025 mix","channel":"Webinar","allocation_eur":61726,"expected_wins":6,"expected_acv_eur":146250},{"scenario":"2025 mix","channel":"Hotel Partner Referral","allocation_eur":33628,"expected_wins":23,"expected_acv_eur":690805},{"scenario":"2025 mix with cap","channel":"Trade Fair","allocation_eur":441372,"expected_wins":22,"expected_acv_eur":953833.02},{"scenario":"2025 mix with cap","channel":"Paid Search","allocation_eur":337389,"expected_wins":11,"expected_acv_eur":166807.83},{"scenario":"2025 mix with cap","channel":"Outbound SDR","allocation_eur":278761,"expected_wins":8,"expected_acv_eur":394418.82},{"scenario":"2025 mix with cap","channel":"LinkedIn Ads","allocation_eur":253650,"expected_wins":10,"expected_acv_eur":283172.22},{"scenario":"2025 mix with cap","channel":"Organic / SEO","allocation_eur":93474,"expected_wins":6,"expected_acv_eur":148475},{"scenario":"2025 mix with cap","channel":"Webinar","allocation_eur":61726,"expected_wins":6,"expected_acv_eur":146250},{"scenario":"2025 mix with cap","channel":"Hotel Partner Referral","allocation_eur":33628,"expected_wins":18,"expected_acv_eur":540630},{"scenario":"25% efficiency","channel":"Trade Fair","allocation_eur":600000,"expected_wins":24,"expected_acv_eur":1040545.12},{"scenario":"25% efficiency","channel":"Outbound SDR","allocation_eur":275000,"expected_wins":8,"expected_acv_eur":394418.82},{"scenario":"25% efficiency","channel":"Organic / SEO","allocation_eur":200000,"expected_wins":8,"expected_acv_eur":197966.67},{"scenario":"25% efficiency","channel":"Webinar","allocation_eur":150000,"expected_wins":8,"expected_acv_eur":195000},{"scenario":"25% efficiency","channel":"LinkedIn Ads","allocation_eur":140000,"expected_wins":6,"expected_acv_eur":169903.33},{"scenario":"25% efficiency","channel":"Paid Search","allocation_eur":75000,"expected_wins":2,"expected_acv_eur":30328.7},{"scenario":"25% efficiency","channel":"Hotel Partner Referral","allocation_eur":60000,"expected_wins":27,"expected_acv_eur":810945},{"scenario":"75% efficiency","channel":"Trade Fair","allocation_eur":600000,"expected_wins":30,"expected_acv_eur":1300681.4},{"scenario":"75% efficiency","channel":"Outbound SDR","allocation_eur":275000,"expected_wins":9,"expected_acv_eur":443721.18},{"scenario":"75% efficiency","channel":"Organic / SEO","allocation_eur":200000,"expected_wins":12,"expected_acv_eur":296950},{"scenario":"75% efficiency","channel":"Webinar","allocation_eur":150000,"expected_wins":13,"expected_acv_eur":316875},{"scenario":"75% efficiency","channel":"LinkedIn Ads","allocation_eur":140000,"expected_wins":6,"expected_acv_eur":169903.33},{"scenario":"75% efficiency","channel":"Paid Search","allocation_eur":75000,"expected_wins":2,"expected_acv_eur":30328.7},{"scenario":"75% efficiency","channel":"Hotel Partner Referral","allocation_eur":60000,"expected_wins":37,"expected_acv_eur":1111295},{"scenario":"Central","channel":"Trade Fair","allocation_eur":600000,"expected_wins":27,"expected_acv_eur":1170613.26},{"scenario":"Central","channel":"Outbound SDR","allocation_eur":275000,"expected_wins":8,"expected_acv_eur":394418.82},{"scenario":"Central","channel":"Organic / SEO","allocation_eur":200000,"expected_wins":10,"expected_acv_eur":247458.33},{"scenario":"Central","channel":"Webinar","allocation_eur":150000,"expected_wins":11,"expected_acv_eur":268125},{"scenario":"Central","channel":"LinkedIn Ads","allocation_eur":140000,"expected_wins":6,"expected_acv_eur":169903.33},{"scenario":"Central","channel":"Paid Search","allocation_eur":75000,"expected_wins":2,"expected_acv_eur":30328.7},{"scenario":"Central","channel":"Hotel Partner Referral","allocation_eur":60000,"expected_wins":32,"expected_acv_eur":961120}],"seasonality":[{"month":"2024-01","active_days":0,"calendar_days":31,"average_active_accounts":0,"confirmed_events":0,"events_per_100":null},{"month":"2024-02","active_days":0,"calendar_days":29,"average_active_accounts":0,"confirmed_events":0,"events_per_100":null},{"month":"2024-03","active_days":42,"calendar_days":31,"average_active_accounts":1.355,"confirmed_events":0,"events_per_100":0},{"month":"2024-04","active_days":211,"calendar_days":30,"average_active_accounts":7.033,"confirmed_events":0,"events_per_100":0},{"month":"2024-05","active_days":410,"calendar_days":31,"average_active_accounts":13.226,"confirmed_events":0,"events_per_100":0},{"month":"2024-06","active_days":668,"calendar_days":30,"average_active_accounts":22.267,"confirmed_events":5,"events_per_100":22.46},{"month":"2024-07","active_days":909,"calendar_days":31,"average_active_accounts":29.323,"confirmed_events":5,"events_per_100":17.05},{"month":"2024-08","active_days":1098,"calendar_days":31,"average_active_accounts":35.419,"confirmed_events":10,"events_per_100":28.23},{"month":"2024-09","active_days":1145,"calendar_days":30,"average_active_accounts":38.167,"confirmed_events":22,"events_per_100":57.64},{"month":"2024-10","active_days":1272,"calendar_days":31,"average_active_accounts":41.032,"confirmed_events":37,"events_per_100":90.17},{"month":"2024-11","active_days":1349,"calendar_days":30,"average_active_accounts":44.967,"confirmed_events":23,"events_per_100":51.15},{"month":"2024-12","active_days":1667,"calendar_days":31,"average_active_accounts":53.774,"confirmed_events":29,"events_per_100":53.93},{"month":"2025-01","active_days":2080,"calendar_days":31,"average_active_accounts":67.097,"confirmed_events":26,"events_per_100":38.75},{"month":"2025-02","active_days":2016,"calendar_days":28,"average_active_accounts":72,"confirmed_events":45,"events_per_100":62.5},{"month":"2025-03","active_days":2379,"calendar_days":31,"average_active_accounts":76.742,"confirmed_events":50,"events_per_100":65.15},{"month":"2025-04","active_days":2469,"calendar_days":30,"average_active_accounts":82.3,"confirmed_events":61,"events_per_100":74.12},{"month":"2025-05","active_days":2780,"calendar_days":31,"average_active_accounts":89.677,"confirmed_events":68,"events_per_100":75.83},{"month":"2025-06","active_days":2917,"calendar_days":30,"average_active_accounts":97.233,"confirmed_events":71,"events_per_100":73.02},{"month":"2025-07","active_days":3205,"calendar_days":31,"average_active_accounts":103.387,"confirmed_events":46,"events_per_100":44.49},{"month":"2025-08","active_days":3594,"calendar_days":31,"average_active_accounts":115.935,"confirmed_events":37,"events_per_100":31.91},{"month":"2025-09","active_days":3700,"calendar_days":30,"average_active_accounts":123.333,"confirmed_events":113,"events_per_100":91.62},{"month":"2025-10","active_days":3942,"calendar_days":31,"average_active_accounts":127.161,"confirmed_events":121,"events_per_100":95.15},{"month":"2025-11","active_days":3959,"calendar_days":30,"average_active_accounts":131.967,"confirmed_events":108,"events_per_100":81.84},{"month":"2025-12","active_days":4245,"calendar_days":31,"average_active_accounts":136.935,"confirmed_events":69,"events_per_100":50.39},{"month":"2026-01","active_days":4497,"calendar_days":31,"average_active_accounts":145.065,"confirmed_events":57,"events_per_100":39.29},{"month":"2026-02","active_days":4261,"calendar_days":28,"average_active_accounts":152.179,"confirmed_events":88,"events_per_100":57.83},{"month":"2026-03","active_days":4879,"calendar_days":31,"average_active_accounts":157.387,"confirmed_events":112,"events_per_100":71.16},{"month":"2026-04","active_days":4968,"calendar_days":30,"average_active_accounts":165.6,"confirmed_events":129,"events_per_100":77.9},{"month":"2026-05","active_days":5372,"calendar_days":31,"average_active_accounts":173.29,"confirmed_events":135,"events_per_100":77.9},{"month":"2026-06","active_days":5443,"calendar_days":30,"average_active_accounts":181.433,"confirmed_events":166,"events_per_100":91.49}],"renewal":[{"bookings_in_first_90_days":"0","eligible":17,"renewed":6,"did_not_renew":11,"renewal_pct":35.29},{"bookings_in_first_90_days":"0-1","eligible":29,"renewed":16,"did_not_renew":13,"renewal_pct":55.17},{"bookings_in_first_90_days":"1","eligible":12,"renewed":10,"did_not_renew":2,"renewal_pct":83.33},{"bookings_in_first_90_days":"2+","eligible":74,"renewed":71,"did_not_renew":3,"renewal_pct":95.95},{"bookings_in_first_90_days":"All","eligible":103,"renewed":87,"did_not_renew":16,"renewal_pct":84.47}],"day30":[{"first_month":"No bookings","eligible":68,"activated":27,"missed_target":41,"activation_pct":39.71,"renewal_eligible":38,"renewals":24,"renewal_pct":63.16},{"first_month":"At least one","eligible":111,"activated":104,"missed_target":7,"activation_pct":93.69,"renewal_eligible":65,"renewals":63,"renewal_pct":96.92}],"scorecard":[{"metric":"Lead conversion","value":3.96,"unit":"%","owner":"Head of Marketing","review":"Monthly"},{"metric":"Acquisition cost","value":14425.53,"unit":"EUR per win","owner":"Head of Marketing","review":"Quarterly"},{"metric":"Annual subscription value per euro","value":2.29,"unit":"EUR per EUR","owner":"Commercial lead","review":"Quarterly"},{"metric":"90-day activation","value":73.18,"unit":"%","owner":"Head of Customer Success","review":"Monthly"},{"metric":"First renewal","value":84.47,"unit":"%","owner":"Head of Customer Success","review":"Monthly"}]}</script>
+  <script>
+    const byId = id => document.getElementById(id);
+    const data = JSON.parse(byId('data').textContent);
+    const count = value => value.toLocaleString('en-US');
+    const euro = value => '€' + count(Math.round(value));
+    const pct = value => value.toFixed(2) + '%';
+    function channelName(name) {
+      const label = document.createElement('span');
+      label.textContent = name;
+      return label.innerHTML;
+    }
+    const stats = items => items.map(([name, value]) =>
+      `<div class="number">${name}<strong>${value}</strong></div>`).join('');
+    function bar(value, max, label) {
+      const width = max > 0 ? 100 * value / max : 0;
+      return `<td class="measure"><span class="track" aria-hidden="true"><span style="width:${width}%"></span></span><span class="amount">${label}</span></td>`;
+    }
+    function acquisition() {
+      const rows = data.acquisition.filter(row => row.lead_year === byId('year').value);
+      const all = rows.find(row => row.channel === 'All channels');
+      byId('acquisitionStats').innerHTML = stats([
+        ['Lead conversion', pct(all.conversion_pct)], ['New customers', count(all.wins)],
+        ['Cost per win', euro(all.cost_per_win_eur)], ['Value per €1', '€' + all.value_per_euro.toFixed(2)],
+        ['Annual value', euro(all.acv_eur)]
+      ]);
+      byId('channels').innerHTML = rows.filter(row => row !== all)
+        .sort((a,b) => b.conversion_pct - a.conversion_pct)
+        .map(row => `<tr><th scope="row">${channelName(row.channel)}</th><td>${count(row.leads)}</td>
+          <td>${row.wins}</td>${bar(row.conversion_pct,20,pct(row.conversion_pct))}
+          <td>${euro(row.spend_eur)}</td><td>${euro(row.cost_per_win_eur)}</td>
+          <td>€${row.value_per_euro.toFixed(2)}</td></tr>`).join('');
+    }
+    function plan() {
+      const scenario = byId('scenario').value;
+      const total = data.scenarios.find(row => row.scenario === scenario);
+      const rows = data.scenario_detail.filter(row => row.scenario === scenario);
+      const history = scenario.endsWith('baseline') ? scenario.slice(0,4) : '2024 and 2025';
+      const cap = total.max_referral_wins ? ' Hotel referrals are capped at ' + total.max_referral_wins + ' wins.' : '';
+      byId('planNote').textContent = 'Based on ' + history + '. Each euro above a channel’s historical annual spend works at '
+        + (total.extra_efficiency * 100) + '% of its earlier efficiency.' + cap;
+      byId('planStats').innerHTML = stats([
+        ['Expected customers', count(total.expected_wins)], ['Annual value', euro(total.expected_acv_eur)],
+        ['Referral customers', rows.find(row => row.channel === 'Hotel Partner Referral').expected_wins],
+        ['Budget', euro(total.total_budget_eur)]
+      ]);
+      const maximum = Math.max(...rows.map(row => row.allocation_eur));
+      byId('plan').innerHTML = rows.map(row => `<tr><th scope="row">${channelName(row.channel)}</th>
+        ${bar(row.allocation_eur, maximum, euro(row.allocation_eur))}
+        <td>${row.expected_wins}</td><td>${euro(row.expected_acv_eur)}</td></tr>`).join('');
+    }
+    function calendar() {
+      const cells = ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+        .map(name => `<b>${name}</b>`);
+      for (const year of ['2024','2025','2026']) {
+        cells.push(`<b>${year}</b>`);
+        const months = data.seasonality.filter(row => row.month.startsWith(year));
+        for (let month = 0; month < 12; month++) {
+          const value = months[month]?.events_per_100;
+          let shade = '';
+          if (value == null) shade = 'empty';
+          else if (value >= 80) shade = 'high';
+          else if (value >= 50) shade = 'medium';
+          cells.push(`<span class="${shade}">${value == null ? '—' : value.toFixed(1)}</span>`);
+        }
+      }
+      byId('calendar').innerHTML = cells.join('');
+    }
+    function retention() {
+      const renewal = data.renewal.find(row => row.bookings_in_first_90_days === 'All');
+      const activation = data.scorecard.find(row => row.metric === '90-day activation');
+      const early = data.day30.find(row => row.first_month === 'No bookings');
+      byId('usage').innerHTML = stats([
+        ['90-day activation', pct(activation.value)], ['First renewal', pct(renewal.renewal_pct)],
+        ['No booking by day 30', early.eligible], ['Of those, missed activation', early.missed_target]
+      ]);
+      byId('renewals').innerHTML = data.renewal.filter(row => ['0','1','2+'].includes(row.bookings_in_first_90_days))
+        .map(row => `<tr><th scope="row">${row.bookings_in_first_90_days}</th>
+          <td>${row.eligible}</td><td>${row.renewed}</td>${bar(row.renewal_pct,100,pct(row.renewal_pct))}</tr>`).join('');
+    }
+    byId('year').addEventListener('change', acquisition);
+    byId('scenario').addEventListener('change', plan);
+    acquisition();
+    plan();
+    calendar();
+    retention();
+  </script>
+</body>
+</html>

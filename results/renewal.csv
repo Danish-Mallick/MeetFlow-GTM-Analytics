@@ -1,0 +1,6 @@
+bookings_in_first_90_days,eligible,renewed,did_not_renew,renewal_pct
+0,17,6,11,35.29
+0-1,29,16,13,55.17
+1,12,10,2,83.33
+2+,74,71,3,95.95
+All,103,87,16,84.47

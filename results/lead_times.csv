@@ -1,0 +1,13 @@
+booking_year,event_type,bookings,median_days
+2024,Conference,73,118
+2025,Conference,280,129.5
+2026,Conference,220,127
+2024,Exhibition / Trade Show,20,118.5
+2025,Exhibition / Trade Show,132,137.5
+2026,Exhibition / Trade Show,88,125.5
+2024,Incentive,41,126
+2025,Incentive,148,126.5
+2026,Incentive,127,130
+2024,Meeting,124,62.5
+2025,Meeting,493,66
+2026,Meeting,372,67

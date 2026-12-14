@@ -1,0 +1,33 @@
+industry	employee_band	companies_in_germany	avg_annual_mice_spend_eur
+Pharma & Life Sciences	50-249	2600	52500
+Pharma & Life Sciences	250-999	572	210000
+Pharma & Life Sciences	1000-4999	143	780000
+Pharma & Life Sciences	5000+	31	3150000
+Automotive	50-249	4100	38500
+Automotive	250-999	902	154000
+Automotive	1000-4999	225	572000
+Automotive	5000+	49	2310000
+Financial Services	50-249	3800	42000
+Financial Services	250-999	836	168000
+Financial Services	1000-4999	209	624000
+Financial Services	5000+	45	2520000
+IT & Software	50-249	9800	31500
+IT & Software	250-999	2156	126000
+IT & Software	1000-4999	539	468000
+IT & Software	5000+	117	1890000
+Industrial Manufacturing	50-249	14500	31500
+Industrial Manufacturing	250-999	3190	126000
+Industrial Manufacturing	1000-4999	797	468000
+Industrial Manufacturing	5000+	174	1890000
+Consulting & Professional Services	50-249	8700	35000
+Consulting & Professional Services	250-999	1914	140000
+Consulting & Professional Services	1000-4999	478	520000
+Consulting & Professional Services	5000+	104	2100000
+Retail & Consumer Goods	50-249	6900	28000
+Retail & Consumer Goods	250-999	1518	112000
+Retail & Consumer Goods	1000-4999	379	416000
+Retail & Consumer Goods	5000+	82	1680000
+Associations & Public Sector	50-249	3100	45500
+Associations & Public Sector	250-999	682	182000
+Associations & Public Sector	1000-4999	170	676000
+Associations & Public Sector	5000+	37	2730000

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="340" viewBox="0 0 990 340" role="img" aria-labelledby="title description">
+  <title id="title">Projected annual contract value for two ways of spending €1.5 million</title>
+  <desc id="description">Bars show the subscription value of new contracts for two channel mixes, with and without a limit on hotel referrals. Customer counts appear on the right.</desc>
+  <rect width="990" height="340" rx="15" fill="#f3f6f5"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#12323a">
+    <text x="36" y="44" font-size="27" font-weight="bold">Annual contract value on a €1.5m budget</text>
+    <g font-size="17" font-weight="bold" fill="#486069">
+      <text x="36" y="88">No referral cap</text>
+      <text x="807" text-anchor="end" y="88">Annual value</text>
+      <text x="949" text-anchor="end" y="88">Customers</text>
+      <text x="36" y="228">Hotel referrals capped at 18 customers</text>
+    </g>
+    <path d="M36 197H951" stroke="#cad8d8"/>
+    <g transform="translate(0 113)">
+    <text x="36" y="19">Proposed plan</text>
+    <rect x="244" width="425.00" height="23" rx="3" fill="#00786b"/>
+    <text x="807" y="19" text-anchor="end" font-weight="bold">€3.24m</text>
+    <text x="949" y="19" text-anchor="end">96</text>
+  </g>
+    <g transform="translate(0 157)">
+    <text x="36" y="19">2025 shares</text>
+    <rect x="244" width="364.93" height="23" rx="3" fill="#879fa9"/>
+    <text x="807" y="19" text-anchor="end" font-weight="bold">€2.78m</text>
+    <text x="949" y="19" text-anchor="end">86</text>
+  </g>
+    <g transform="translate(0 253)">
+    <text x="36" y="19">Proposed plan</text>
+    <rect x="244" width="369.88" height="23" rx="3" fill="#00786b"/>
+    <text x="807" y="19" text-anchor="end" font-weight="bold">€2.82m</text>
+    <text x="949" y="19" text-anchor="end">82</text>
+  </g>
+    <g transform="translate(0 297)">
+    <text x="36" y="19">2025 shares</text>
+    <rect x="244" width="345.25" height="23" rx="3" fill="#879fa9"/>
+    <text x="807" y="19" text-anchor="end" font-weight="bold">€2.63m</text>
+    <text x="949" y="19" text-anchor="end">81</text>
+  </g>
+  </g>
+</svg>

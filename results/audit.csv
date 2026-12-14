@@ -1,0 +1,17 @@
+issue,rows_affected,impact_eur
+Exact extra lead rows,110,
+Missing industry before recovery,178,
+Missing industry after recovery,173,
+Won ACV replaced from account,6,192800
+Invalid close date on win,2,
+Invalid close date on loss,12,
+Possible GMV overstatement,8,37597906.17
+Booked after churn,5,9360.06
+Booked on churn date,1,7547.1
+Estimated spend row,1,19000
+Open opportunities,68,
+Future event dates,490,
+Future confirmed events,456,
+City aliases,141,
+Zero attendees,4,
+Cancelled bookings,145,0

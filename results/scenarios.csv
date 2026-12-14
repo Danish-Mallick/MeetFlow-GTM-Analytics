@@ -1,0 +1,9 @@
+scenario,mix,total_budget_eur,extra_efficiency,max_referral_wins,expected_wins,expected_acv_eur
+2025 mix with cap,2025 shares,1500000,0.5,18,81,2633586.9
+18 referral wins,Proposed,1500000,0.5,18,82,2821477.44
+25% efficiency,Proposed,1500000,0.25,,83,2839107.64
+2024 baseline,Proposed,1500000,0.5,,86,2752612.71
+2025 mix,2025 shares,1500000,0.5,,86,2783761.9
+Central,Proposed,1500000,0.5,,96,3241967.44
+2025 baseline,Proposed,1500000,0.5,,104,3685360.61
+75% efficiency,Proposed,1500000,0.75,,109,3669754.6

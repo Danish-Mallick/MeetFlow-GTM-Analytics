@@ -1,0 +1,17 @@
+region,leads,opportunities,closed_deals,wins,closed_win_pct
+Nordrhein-Westfalen,1223,157,146,49,33.56
+Bayern,1085,140,121,34,28.1
+Baden-Württemberg,941,117,104,28,26.92
+Hessen,710,80,75,25,33.33
+Berlin,380,65,59,19,32.2
+Hamburg,477,53,49,17,34.69
+Niedersachsen,338,48,43,6,13.95
+Brandenburg,87,17,15,4,26.67
+Sachsen,210,24,24,4,16.67
+Schleswig-Holstein,86,11,10,4,40
+Mecklenburg-Vorpommern,58,9,8,3,37.5
+Rheinland-Pfalz,94,12,12,3,25
+Thüringen,91,17,17,3,17.65
+Bremen,52,5,4,2,50
+Saarland,30,4,4,1,25
+Sachsen-Anhalt,72,6,6,1,16.67

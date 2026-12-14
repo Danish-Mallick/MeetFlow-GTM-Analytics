@@ -1,0 +1,204 @@
+account_id	industry	employee_band	segment	region	acquisition_channel	contract_start_date	acv_eur	churn_date	status
+A20002	Retail & Consumer Goods	5000+	Enterprise	Baden-Württemberg	Trade Fair	2024-05-16	58680		Active
+A20003	Financial Services	250-999	Mid-Market	Nordrhein-Westfalen	Paid Search	2024-03-31	12810		Active
+A20004	Industrial Manufacturing	250-999	Mid-Market	Hessen	Hotel Partner Referral	2024-03-30	16240		Active
+A20005	Associations & Public Sector	1000-4999	Enterprise	Nordrhein-Westfalen	Trade Fair	2024-05-05	97760		Active
+A20007	Industrial Manufacturing	1000-4999	Enterprise	Thüringen	Outbound SDR	2024-05-13	98250		Active
+A20008	Automotive	250-999	Mid-Market	Hamburg	Webinar	2024-03-08	9140		Active
+A20010	Automotive	1000-4999	Enterprise	Nordrhein-Westfalen	Trade Fair	2024-06-01	69420		Active
+A20014	IT & Software	5000+	Enterprise	Berlin	Trade Fair	2024-07-24	101880		Active
+A20015	IT & Software	250-999	Mid-Market	Bayern	Trade Fair	2024-05-18	19060		Active
+A20023	Financial Services	250-999	Mid-Market	Nordrhein-Westfalen	Trade Fair	2024-05-01	12160		Active
+A20025	IT & Software	5000+	Enterprise	Schleswig-Holstein	Trade Fair	2024-04-19	107620		Active
+A20027	Pharma & Life Sciences	50-249	SMB	Niedersachsen	Hotel Partner Referral	2024-04-01	4610	2026-04-01	Churned
+A20030	IT & Software	1000-4999	Enterprise	Sachsen	Webinar	2024-05-28	42970		Active
+A20031	Automotive	50-249	SMB	Baden-Württemberg	Trade Fair	2024-03-25	4920		Active
+A20032	Associations & Public Sector	50-249	SMB	Nordrhein-Westfalen	Paid Search	2024-03-24	3420	2026-03-24	Churned
+A20045	Financial Services	1000-4999	Enterprise	Hessen	Outbound SDR	2024-05-20	53930		Active
+A20047	Automotive	50-249	SMB	Bayern	Paid Search	2024-04-14	5410	2025-04-14	Churned
+A20048	IT & Software	5000+	Enterprise	Hessen	Outbound SDR	2024-05-27	52110		Active
+A20056	Consulting & Professional Services	1000-4999	Enterprise	Mecklenburg-Vorpommern	Trade Fair	2024-06-02	96860		Active
+A20057	Financial Services	5000+	Enterprise	Baden-Württemberg	Hotel Partner Referral	2024-08-23	120060		Active
+A20059	Automotive	250-999	Mid-Market	Sachsen	Hotel Partner Referral	2024-06-14	31130		Active
+A20064	Financial Services	1000-4999	Enterprise	Hessen	Trade Fair	2024-08-24	84480		Active
+A20065	Consulting & Professional Services	50-249	SMB	Berlin	Hotel Partner Referral	2024-04-29	5000		Active
+A20069	Retail & Consumer Goods	250-999	Mid-Market	Berlin	Trade Fair	2024-06-14	16310	2025-06-14	Churned
+A20072	Financial Services	250-999	Mid-Market	Nordrhein-Westfalen	Hotel Partner Referral	2024-05-30	15760	2025-05-30	Churned
+A20076	Financial Services	250-999	Mid-Market	Nordrhein-Westfalen	Organic / SEO	2024-07-02	13660		Active
+A20077	Retail & Consumer Goods	250-999	Mid-Market	Bayern	Hotel Partner Referral	2024-05-31	27780		Active
+A20078	Industrial Manufacturing	250-999	Mid-Market	Berlin	Trade Fair	2024-07-13	28600		Active
+A20080	Retail & Consumer Goods	250-999	Mid-Market	Baden-Württemberg	Webinar	2024-07-25	10060		Active
+A20081	Automotive	250-999	Mid-Market	Bayern	Hotel Partner Referral	2024-07-05	16400		Active
+A20085	IT & Software	250-999	Mid-Market	Nordrhein-Westfalen	LinkedIn Ads	2024-06-26	17830	2025-06-26	Churned
+A20090	Industrial Manufacturing	250-999	Mid-Market	Hamburg	Hotel Partner Referral	2024-07-30	15260		Active
+A20094	Retail & Consumer Goods	50-249	SMB	Nordrhein-Westfalen	Paid Search	2024-07-03	3990	2025-07-03	Churned
+A20114	Industrial Manufacturing	50-249	SMB	Bayern	Hotel Partner Referral	2024-07-29	5000		Active
+A20124	IT & Software	50-249	SMB	Hessen	LinkedIn Ads	2024-07-02	3550	2025-07-02	Churned
+A20126	Financial Services	50-249	SMB	Baden-Württemberg	Webinar	2024-07-22	5550		Active
+A20127	Pharma & Life Sciences	250-999	Mid-Market	Mecklenburg-Vorpommern	Hotel Partner Referral	2024-08-26	32770		Active
+A20129	Retail & Consumer Goods	250-999	Mid-Market	Nordrhein-Westfalen	LinkedIn Ads	2024-08-11	24820		Active
+A20134	Consulting & Professional Services	1000-4999	Enterprise	Brandenburg	Hotel Partner Referral	2024-12-08	57300		Active
+A20138	Industrial Manufacturing	1000-4999	Enterprise	Schleswig-Holstein	Hotel Partner Referral	2024-10-05	33160		Active
+A20139	Pharma & Life Sciences	5000+	Enterprise	Hamburg	Hotel Partner Referral	2024-10-24	74870		Active
+A20142	Automotive	250-999	Mid-Market	Hamburg	Hotel Partner Referral	2024-12-14	18950		Active
+A20143	Consulting & Professional Services	250-999	Mid-Market	Hessen	Hotel Partner Referral	2024-09-26	23750		Active
+A20152	IT & Software	250-999	Mid-Market	Nordrhein-Westfalen	Paid Search	2024-10-12	24480		Active
+A20161	IT & Software	250-999	Mid-Market	Nordrhein-Westfalen	Hotel Partner Referral	2024-11-01	24070		Active
+A20164	Financial Services	50-249	SMB	Bayern	Hotel Partner Referral	2024-10-24	3650	2025-10-24	Churned
+A20176	Financial Services	1000-4999	Enterprise	Thüringen	Hotel Partner Referral	2024-12-02	69440		Active
+A20184	Automotive	1000-4999	Enterprise	Baden-Württemberg	LinkedIn Ads	2024-12-28	83680		Active
+A20185	Financial Services	1000-4999	Enterprise	Hessen	Paid Search	2025-01-07	58920		Active
+A20186	Retail & Consumer Goods	250-999	Mid-Market	Baden-Württemberg	Hotel Partner Referral	2025-01-12	34110	2026-01-12	Churned
+A20188	Industrial Manufacturing	250-999	Mid-Market	Bayern	Outbound SDR	2025-01-18	11780	2026-01-18	Churned
+A20189	IT & Software	250-999	Mid-Market	Nordrhein-Westfalen	Hotel Partner Referral	2024-11-28	13010	2025-11-28	Churned
+A20190	Consulting & Professional Services	250-999	Mid-Market	Baden-Württemberg	Paid Search	2024-12-09	25060		Active
+A20192	Industrial Manufacturing	250-999	Mid-Market	Baden-Württemberg	Outbound SDR	2025-01-20	11890		Active
+A20193	Automotive	50-249	SMB	Niedersachsen	Trade Fair	2024-11-14	3590		Active
+A20197	Financial Services	50-249	SMB	Bayern	Paid Search	2024-11-22	5720		Active
+A20198	Retail & Consumer Goods	1000-4999	Enterprise	Hamburg	Hotel Partner Referral	2025-01-17	49300		Active
+A20199	Automotive	250-999	Mid-Market	Nordrhein-Westfalen	Webinar	2024-12-20	22700		Active
+A20200	Associations & Public Sector	250-999	Mid-Market	Bayern	Hotel Partner Referral	2024-12-26	19970	2025-12-26	Churned
+A20205	Financial Services	1000-4999	Enterprise	Berlin	Outbound SDR	2024-12-12	77850		Active
+A20206	Pharma & Life Sciences	50-249	SMB	Baden-Württemberg	Trade Fair	2024-12-22	6440		Active
+A20207	Consulting & Professional Services	250-999	Mid-Market	Nordrhein-Westfalen	Trade Fair	2024-12-24	23650		Active
+A20210	Consulting & Professional Services	50-249	SMB	Nordrhein-Westfalen	Paid Search	2024-12-02	8360	2025-12-02	Churned
+A20211	IT & Software	250-999	Mid-Market	Baden-Württemberg	Trade Fair	2024-12-17	13080		Active
+A20214	Financial Services	250-999	Mid-Market	Baden-Württemberg	Hotel Partner Referral	2025-01-03	8510		Active
+A20218	Consulting & Professional Services	250-999	Mid-Market	Nordrhein-Westfalen	Trade Fair	2025-01-09	10210		Active
+A20222	Industrial Manufacturing	1000-4999	Enterprise	Nordrhein-Westfalen	Trade Fair	2025-01-25	40090		Active
+A20230	Industrial Manufacturing	1000-4999	Enterprise	Nordrhein-Westfalen	Hotel Partner Referral	2024-12-29	29800		Active
+A20231	Automotive	250-999	Mid-Market	Hamburg	LinkedIn Ads	2025-01-06	19020		Active
+A20233	IT & Software	250-999	Mid-Market	Hamburg	Organic / SEO	2024-12-25	20340		Active
+A20235	Financial Services	1000-4999	Enterprise	Hamburg	Paid Search	2025-03-19	65900	2026-03-19	Churned
+A20242	Automotive	250-999	Mid-Market	Nordrhein-Westfalen	Organic / SEO	2025-01-14	34920		Active
+A20248	Retail & Consumer Goods	250-999	Mid-Market	Hessen	Hotel Partner Referral	2025-02-12	14560		Active
+A20251	Financial Services	1000-4999	Enterprise	Bayern	LinkedIn Ads	2025-03-13	51880		Active
+A20254	Automotive	250-999	Mid-Market	Baden-Württemberg	Paid Search	2025-03-11	14290	2026-03-11	Churned
+A20256	Associations & Public Sector	250-999	Mid-Market	Hessen	LinkedIn Ads	2025-03-22	15380		Active
+A20260	Pharma & Life Sciences	1000-4999	Enterprise	Bayern	Trade Fair	2025-05-18	31930		Active
+A20261	Automotive	50-249	SMB	Baden-Württemberg	LinkedIn Ads	2025-02-18	5910	2026-02-18	Churned
+A20262	Retail & Consumer Goods	250-999	Mid-Market	Bayern	Hotel Partner Referral	2025-03-02	8790		Active
+A20266	Automotive	250-999	Mid-Market	Bayern	Trade Fair	2025-05-06	15070		Active
+A20268	Automotive	1000-4999	Enterprise	Hessen	Trade Fair	2025-04-11	31910		Active
+A20274	IT & Software	250-999	Mid-Market	Nordrhein-Westfalen	Hotel Partner Referral	2025-03-28	25010		Active
+A20275	Financial Services	50-249	SMB	Hessen	LinkedIn Ads	2025-03-13	5230	2026-03-13	Churned
+A20287	Consulting & Professional Services	1000-4999	Enterprise	Rheinland-Pfalz	Webinar	2025-06-20	65190		Active
+A20291	Financial Services	1000-4999	Enterprise	Berlin	Trade Fair	2025-06-26	82640		Active
+A20292	IT & Software	1000-4999	Enterprise	Bayern	Hotel Partner Referral	2025-04-20	82520		Active
+A20294	Financial Services	1000-4999	Enterprise	Baden-Württemberg	Trade Fair	2025-05-22	35000		Active
+A20295	IT & Software	250-999	Mid-Market	Baden-Württemberg	Organic / SEO	2025-05-15	7650		Active
+A20300	Consulting & Professional Services	250-999	Mid-Market	Hessen	LinkedIn Ads	2025-05-05	12570		Active
+A20301	Financial Services	5000+	Enterprise	Nordrhein-Westfalen	Trade Fair	2025-08-22	107830		Active
+A20304	Associations & Public Sector	1000-4999	Enterprise	Hessen	Organic / SEO	2025-06-09	74680		Active
+A20310	Automotive	1000-4999	Enterprise	Bayern	LinkedIn Ads	2025-07-26	100270		Active
+A20313	IT & Software	250-999	Mid-Market	Bremen	Outbound SDR	2025-05-02	28300		Active
+A20315	Industrial Manufacturing	50-249	SMB	Baden-Württemberg	Hotel Partner Referral	2025-04-14	5520		Active
+A20321	Pharma & Life Sciences	50-249	SMB	Nordrhein-Westfalen	Hotel Partner Referral	2025-04-04	8910		Active
+A20326	Automotive	250-999	Mid-Market	Schleswig-Holstein	Paid Search	2025-05-06	16990		Active
+A20327	Pharma & Life Sciences	250-999	Mid-Market	Mecklenburg-Vorpommern	Outbound SDR	2025-04-20	23260		Active
+A20329	Industrial Manufacturing	5000+	Enterprise	Nordrhein-Westfalen	Trade Fair	2025-06-08	76290		Active
+A20332	Pharma & Life Sciences	5000+	Enterprise	Baden-Württemberg	Outbound SDR	2025-07-17	105540		Active
+A20333	Automotive	1000-4999	Enterprise	Baden-Württemberg	Trade Fair	2025-05-27	40190		Active
+A20338	Financial Services	5000+	Enterprise	Baden-Württemberg	Trade Fair	2025-07-26	61150		Active
+A20340	Consulting & Professional Services	1000-4999	Enterprise	Hessen	Webinar	2025-05-18	66310		Active
+A20343	Associations & Public Sector	250-999	Mid-Market	Niedersachsen	Webinar	2025-07-25	22260		Active
+A20344	Pharma & Life Sciences	1000-4999	Enterprise	Hamburg	Trade Fair	2025-08-14	84810		Active
+A20346	Financial Services	1000-4999	Enterprise	Nordrhein-Westfalen	Outbound SDR	2025-08-12	38990		Active
+A20349	Automotive	250-999	Mid-Market	Sachsen	Hotel Partner Referral	2025-06-01	19600		Active
+A20359	IT & Software	1000-4999	Enterprise	Nordrhein-Westfalen	Trade Fair	2025-08-26	51860		Active
+A20364	IT & Software	50-249	SMB	Bayern	Paid Search	2025-05-30	6060		Active
+A20369	Automotive	250-999	Mid-Market	Sachsen	Organic / SEO	2025-06-17	14770		Active
+A20381	IT & Software	50-249	SMB	Hamburg	Paid Search	2025-05-25	5410		Active
+A20382	IT & Software	1000-4999	Enterprise	Nordrhein-Westfalen	Webinar	2025-08-22	28430		Active
+A20388	Consulting & Professional Services	50-249	SMB	Hessen	Webinar	2025-06-17	4610		Active
+A20389	Financial Services	250-999	Mid-Market	Baden-Württemberg	Paid Search	2025-07-07	29490		Active
+A20392	Industrial Manufacturing	250-999	Mid-Market	Berlin	LinkedIn Ads	2025-07-10	16010		Active
+A20395	Pharma & Life Sciences	250-999	Mid-Market	Hamburg	Trade Fair	2025-08-04	12280		Active
+A20397	Associations & Public Sector	250-999	Mid-Market	Nordrhein-Westfalen	Trade Fair	2025-07-25	21610		Active
+A20401	Pharma & Life Sciences	250-999	Mid-Market	Hessen	Hotel Partner Referral	2025-08-16	21830		Active
+A20409	Industrial Manufacturing	1000-4999	Enterprise	Hamburg	Hotel Partner Referral	2025-10-10	46780		Active
+A20411	Retail & Consumer Goods	250-999	Mid-Market	Hamburg	Outbound SDR	2025-07-03	26930		Active
+A20412	IT & Software	250-999	Mid-Market	Nordrhein-Westfalen	Trade Fair	2025-07-14	12600		Active
+A20413	IT & Software	50-249	SMB	Brandenburg	Trade Fair	2025-08-05	6140		Active
+A20417	Financial Services	250-999	Mid-Market	Bayern	Hotel Partner Referral	2025-08-17	18990		Active
+A20419	IT & Software	250-999	Mid-Market	Bayern	Trade Fair	2025-07-26	21470		Active
+A20420	Financial Services	50-249	SMB	Hamburg	Trade Fair	2025-07-16	3340		Active
+A20421	Financial Services	50-249	SMB	Baden-Württemberg	Paid Search	2025-07-11	4090		Active
+A20422	Financial Services	50-249	SMB	Nordrhein-Westfalen	Paid Search	2025-07-15	5330		Active
+A20423	Financial Services	5000+	Enterprise	Hessen	Trade Fair	2025-10-15	102060		Active
+A20425	IT & Software	5000+	Enterprise	Berlin	Outbound SDR	2025-10-26	69120		Active
+A20434	IT & Software	50-249	SMB	Bremen	Paid Search	2025-08-08	3830		Active
+A20436	Automotive	250-999	Mid-Market	Bayern	Outbound SDR	2025-08-22	6720		Active
+A20440	Pharma & Life Sciences	250-999	Mid-Market	Nordrhein-Westfalen	Organic / SEO	2025-09-10	15930		Active
+A20443	Associations & Public Sector	5000+	Enterprise	Hessen	Outbound SDR	2025-11-20	74770		Active
+A20451	Industrial Manufacturing	250-999	Mid-Market	Nordrhein-Westfalen	Organic / SEO	2025-09-18	15520		Active
+A20452	Retail & Consumer Goods	250-999	Mid-Market	Schleswig-Holstein	Hotel Partner Referral	2025-09-05	7760		Active
+A20453	IT & Software	50-249	SMB	Bayern	Webinar	2025-09-21	4890		Active
+A20456	Financial Services	1000-4999	Enterprise	Niedersachsen	Hotel Partner Referral	2026-01-28	97000		Active
+A20457	Automotive	1000-4999	Enterprise	Nordrhein-Westfalen	Paid Search	2026-01-27	37670		Active
+A20461	Consulting & Professional Services	1000-4999	Enterprise	Thüringen	Outbound SDR	2026-01-23	61470		Active
+A20462	Industrial Manufacturing	250-999	Mid-Market	Nordrhein-Westfalen	Organic / SEO	2025-11-15	22860		Active
+A20469	Pharma & Life Sciences	1000-4999	Enterprise	Berlin	Outbound SDR	2026-01-09	69150		Active
+A20478	IT & Software	250-999	Mid-Market	Bayern	Hotel Partner Referral	2025-12-10	17030		Active
+A20482	Consulting & Professional Services	1000-4999	Enterprise	Bayern	Hotel Partner Referral	2025-12-30	59300		Active
+A20485	Financial Services	50-249	SMB	Bayern	LinkedIn Ads	2025-11-13	5800		Active
+A20486	Financial Services	50-249	SMB	Nordrhein-Westfalen	Organic / SEO	2025-10-18	8250		Active
+A20487	Financial Services	50-249	SMB	Berlin	Paid Search	2025-10-17	3500		Active
+A20489	Industrial Manufacturing	250-999	Mid-Market	Hessen	Paid Search	2025-12-07	14470		Active
+A20493	Associations & Public Sector	50-249	SMB	Berlin	LinkedIn Ads	2025-10-31	3640		Active
+A20494	Retail & Consumer Goods	250-999	Mid-Market	Baden-Württemberg	LinkedIn Ads	2025-11-14	26010		Active
+A20498	Financial Services	250-999	Mid-Market	Nordrhein-Westfalen	Hotel Partner Referral	2025-12-27	15760		Active
+A20505	Automotive	1000-4999	Enterprise	Bayern	LinkedIn Ads	2026-02-04	98180		Active
+A20507	Automotive	5000+	Enterprise	Rheinland-Pfalz	Outbound SDR	2026-01-09	28080		Active
+A20511	IT & Software	50-249	SMB	Nordrhein-Westfalen	Paid Search	2025-12-07	3090		Active
+A20512	IT & Software	250-999	Mid-Market	Bayern	Trade Fair	2025-12-21	22900		Active
+A20513	Industrial Manufacturing	1000-4999	Enterprise	Nordrhein-Westfalen	Trade Fair	2026-02-01	80350		Active
+A20515	Financial Services	250-999	Mid-Market	Berlin	Webinar	2026-01-01	10390		Active
+A20520	Associations & Public Sector	250-999	Mid-Market	Hessen	Trade Fair	2025-12-29	22870		Active
+A20522	Automotive	50-249	SMB	Berlin	Organic / SEO	2025-12-15	5470		Active
+A20525	Pharma & Life Sciences	5000+	Enterprise	Nordrhein-Westfalen	Organic / SEO	2026-01-12	62900		Active
+A20527	Pharma & Life Sciences	1000-4999	Enterprise	Hamburg	Trade Fair	2026-03-04	52160		Active
+A20531	Industrial Manufacturing	50-249	SMB	Nordrhein-Westfalen	Trade Fair	2025-12-10	4740		Active
+A20534	IT & Software	1000-4999	Enterprise	Bayern	Trade Fair	2026-02-28	53180		Active
+A20535	Financial Services	250-999	Mid-Market	Bayern	Trade Fair	2026-01-14	18820		Active
+A20539	Associations & Public Sector	250-999	Mid-Market	Bayern	Hotel Partner Referral	2026-01-15	20830		Active
+A20544	Consulting & Professional Services	5000+	Enterprise	Bayern	Trade Fair	2026-02-24	195730		Active
+A20548	Associations & Public Sector	1000-4999	Enterprise	Rheinland-Pfalz	Trade Fair	2026-02-22	30280		Active
+A20557	IT & Software	50-249	SMB	Nordrhein-Westfalen	LinkedIn Ads	2025-12-06	5000		Active
+A20561	Retail & Consumer Goods	1000-4999	Enterprise	Nordrhein-Westfalen	Hotel Partner Referral	2026-02-13	49300		Active
+A20563	Financial Services	1000-4999	Enterprise	Hamburg	Hotel Partner Referral	2026-03-30	61220		Active
+A20564	Consulting & Professional Services	1000-4999	Enterprise	Nordrhein-Westfalen	Hotel Partner Referral	2026-03-24	80000		Active
+A20566	Consulting & Professional Services	250-999	Mid-Market	Berlin	Paid Search	2026-01-22	22020		Active
+A20569	Pharma & Life Sciences	250-999	Mid-Market	Bayern	LinkedIn Ads	2026-03-13	14930		Active
+A20574	Associations & Public Sector	250-999	Mid-Market	Baden-Württemberg	Hotel Partner Referral	2026-03-06	7930		Active
+A20576	Pharma & Life Sciences	50-249	SMB	Hessen	Paid Search	2026-02-11	6140		Active
+A20580	Financial Services	50-249	SMB	Berlin	Trade Fair	2026-03-02	3930		Active
+A20584	IT & Software	1000-4999	Enterprise	Nordrhein-Westfalen	Trade Fair	2026-06-27	114100		Active
+A20590	Financial Services	250-999	Mid-Market	Hessen	Hotel Partner Referral	2026-04-12	10240		Active
+A20595	Consulting & Professional Services	250-999	Mid-Market	Bayern	Paid Search	2026-03-21	23370		Active
+A20598	Consulting & Professional Services	50-249	SMB	Baden-Württemberg	Webinar	2026-04-04	10040		Active
+A20602	Financial Services	1000-4999	Enterprise	Nordrhein-Westfalen	Hotel Partner Referral	2026-04-03	80240		Active
+A20605	Industrial Manufacturing	1000-4999	Enterprise	Berlin	Trade Fair	2026-06-10	65670		Active
+A20611	Industrial Manufacturing	1000-4999	Enterprise	Nordrhein-Westfalen	Hotel Partner Referral	2026-05-24	31480		Active
+A20617	Consulting & Professional Services	1000-4999	Enterprise	Berlin	Trade Fair	2026-05-05	38870		Active
+A20619	Pharma & Life Sciences	250-999	Mid-Market	Hessen	Trade Fair	2026-03-30	16290		Active
+A20620	Consulting & Professional Services	5000+	Enterprise	Brandenburg	Trade Fair	2026-05-17	77230		Active
+A20621	Industrial Manufacturing	50-249	SMB	Bayern	Webinar	2026-03-29	4060		Active
+A20626	Consulting & Professional Services	250-999	Mid-Market	Berlin	Hotel Partner Referral	2026-05-03	15690		Active
+A20632	Automotive	50-249	SMB	Niedersachsen	Hotel Partner Referral	2026-03-27	3970		Active
+A20634	IT & Software	250-999	Mid-Market	Bayern	Hotel Partner Referral	2026-04-16	13410		Active
+A20635	Financial Services	50-249	SMB	Nordrhein-Westfalen	Paid Search	2026-03-31	3780		Active
+A20641	Consulting & Professional Services	50-249	SMB	Nordrhein-Westfalen	Organic / SEO	2026-05-01	3020		Active
+A20645	Pharma & Life Sciences	250-999	Mid-Market	Bayern	LinkedIn Ads	2026-04-05	34640		Active
+A20648	Industrial Manufacturing	50-249	SMB	Baden-Württemberg	Paid Search	2026-04-28	4400		Active
+A20652	Automotive	5000+	Enterprise	Saarland	Hotel Partner Referral	2026-06-06	38250		Active
+A20666	Pharma & Life Sciences	250-999	Mid-Market	Berlin	Organic / SEO	2026-04-18	9250		Active
+A20671	IT & Software	250-999	Mid-Market	Nordrhein-Westfalen	Trade Fair	2026-06-05	21910		Active
+A20681	Financial Services	50-249	SMB	Sachsen-Anhalt	Hotel Partner Referral	2026-05-10	4410		Active
+A20684	Financial Services	250-999	Mid-Market	Baden-Württemberg	Trade Fair	2026-06-08	21540		Active
+A20690	Financial Services	50-249	SMB	Hessen	Webinar	2026-04-24	4070		Active
+A20695	Associations & Public Sector	50-249	SMB	Hamburg	Organic / SEO	2026-05-31	6160		Active
+A20702	Financial Services	250-999	Mid-Market	Brandenburg	Organic / SEO	2026-06-19	27930		Active
+A20721	Financial Services	50-249	SMB	Hessen	Organic / SEO	2026-06-06	7110		Active
+A20730	Industrial Manufacturing	50-249	SMB	Baden-Württemberg	Hotel Partner Referral	2026-06-17	6950		Active
+A20732	Industrial Manufacturing	50-249	SMB	Niedersachsen	Trade Fair	2026-06-18	5310		Active

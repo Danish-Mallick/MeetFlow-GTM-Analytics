@@ -1,0 +1,49 @@
+channel,lost_reason,lost,share_of_losses_pct
+All channels,Chose competitor,145,29.35
+All channels,Price / budget,126,25.51
+All channels,No decision,94,19.03
+All channels,Missing feature,60,12.15
+All channels,Procurement / compliance,45,9.11
+All channels,Timing / event cancelled,24,4.86
+Hotel Partner Referral,Chose competitor,28,32.94
+Hotel Partner Referral,No decision,20,23.53
+Hotel Partner Referral,Price / budget,19,22.35
+Hotel Partner Referral,Procurement / compliance,8,9.41
+Hotel Partner Referral,Missing feature,6,7.06
+Hotel Partner Referral,Timing / event cancelled,4,4.71
+LinkedIn Ads,Chose competitor,19,30.65
+LinkedIn Ads,Price / budget,15,24.19
+LinkedIn Ads,No decision,14,22.58
+LinkedIn Ads,Missing feature,7,11.29
+LinkedIn Ads,Timing / event cancelled,6,9.68
+LinkedIn Ads,Procurement / compliance,1,1.61
+Organic / SEO,Price / budget,23,34.85
+Organic / SEO,Chose competitor,16,24.24
+Organic / SEO,Missing feature,11,16.67
+Organic / SEO,No decision,8,12.12
+Organic / SEO,Procurement / compliance,6,9.09
+Organic / SEO,Timing / event cancelled,2,3.03
+Outbound SDR,Chose competitor,9,31.03
+Outbound SDR,Procurement / compliance,9,31.03
+Outbound SDR,Missing feature,5,17.24
+Outbound SDR,Price / budget,4,13.79
+Outbound SDR,No decision,1,3.45
+Outbound SDR,Timing / event cancelled,1,3.45
+Paid Search,Price / budget,30,31.25
+Paid Search,Chose competitor,28,29.17
+Paid Search,No decision,20,20.83
+Paid Search,Missing feature,9,9.38
+Paid Search,Timing / event cancelled,7,7.29
+Paid Search,Procurement / compliance,2,2.08
+Trade Fair,Chose competitor,31,28.97
+Trade Fair,No decision,23,21.5
+Trade Fair,Missing feature,18,16.82
+Trade Fair,Price / budget,17,15.89
+Trade Fair,Procurement / compliance,17,15.89
+Trade Fair,Timing / event cancelled,1,0.93
+Webinar,Price / budget,18,36.73
+Webinar,Chose competitor,14,28.57
+Webinar,No decision,8,16.33
+Webinar,Missing feature,4,8.16
+Webinar,Timing / event cancelled,3,6.12
+Webinar,Procurement / compliance,2,4.08
